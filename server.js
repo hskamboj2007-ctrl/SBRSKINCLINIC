@@ -19,6 +19,9 @@ const EMAIL_LOG_PATH = path.join(__dirname, 'sent_emails.log');
 app.use(cors());
 app.use(express.json());
 
+// Serve static files from the Vite build directory (dist)
+app.use(express.static(path.join(__dirname, 'dist')));
+
 // Initialize JSON database
 async function initDb() {
   try {
