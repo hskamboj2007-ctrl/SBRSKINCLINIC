@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+    <script src="/booking.js" type="module" defer></script>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SBR Skin Clinic | Scientific Serenity</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=EB+Garamond:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#faf7f2",
+                    "inverse-primary": "#c8c6c2",
+                    "on-secondary-fixed-variant": "#6c3833",
+                    "on-tertiary-fixed-variant": "#594321",
+                    "error-container": "#ffdad6",
+                    "surface-container": "#f0eded",
+                    "on-tertiary": "#ffffff",
+                    "secondary-container": "#ffb4ac",
+                    "tertiary-container": "#fff6ee",
+                    "surface-tint": "#5f5e5b",
+                    "on-surface": "#1b1c1c",
+                    "tertiary-fixed-dim": "#e1c296",
+                    "on-primary-fixed-variant": "#474743",
+                    "error": "#ba1a1a",
+                    "secondary-fixed-dim": "#ffb4ac",
+                    "on-error-container": "#93000a",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-on-surface": "#f3f0f0",
+                    "primary": "#5f5e5b",
+                    "surface": "#fcf9f8",
+                    "outline-variant": "#c8c7be",
+                    "on-tertiary-container": "#876d48",
+                    "tertiary-fixed": "#ffddb0",
+                    "on-secondary-container": "#7a433e",
+                    "outline": "#787770",
+                    "primary-fixed": "#e5e2dd",
+                    "on-background": "#1b1c1c",
+                    "tertiary": "#725a37",
+                    "on-secondary": "#ffffff",
+                    "background": "#fcf9f8",
+                    "surface-variant": "#e4e2e1",
+                    "surface-container-high": "#eae7e7",
+                    "on-primary-container": "#72716d",
+                    "on-primary": "#ffffff",
+                    "secondary": "#884f49",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed": "#1c1c19",
+                    "surface-container-highest": "#e4e2e1",
+                    "inverse-surface": "#303030",
+                    "surface-bright": "#fcf9f8",
+                    "on-secondary-fixed": "#360e0b",
+                    "secondary-fixed": "#ffdad6",
+                    "on-surface-variant": "#474741",
+                    "on-tertiary-fixed": "#281800",
+                    "surface-container-low": "#f6f3f2",
+                    "surface-dim": "#dcd9d9",
+                    "primary-fixed-dim": "#c8c6c2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "unit": "8px",
+                    "section-gap": "120px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "margin-desktop": "64px",
+                    "margin-mobile": "20px"
+            },
+            "fontFamily": {
+                    "accent-label": ["DM Sans"],
+                    "headline-md": ["EB Garamond"],
+                    "body-md": ["DM Sans"],
+                    "display-lg-mobile": ["EB Garamond"],
+                    "body-lg": ["DM Sans"],
+                    "headline-sm": ["EB Garamond"],
+                    "display-lg": ["EB Garamond"]
+            },
+            "fontSize": {
+                    "accent-label": ["12px", {"lineHeight": "1", "letterSpacing": "0.15em", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .mesh-gradient {
+            background-color: #fcf9f8;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(255, 180, 172, 0.15) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(255, 246, 238, 0.4) 0px, transparent 50%),
+                radial-gradient(at 100% 0%, rgba(229, 226, 221, 0.1) 0px, transparent 50%);
+            animation: meshMove 15s ease infinite alternate;
+        }
+
+        @keyframes meshMove {
+            0% { background-position: 0% 0%; }
+            100% { background-position: 100% 100%; }
+        }
+
+        .glass-card {
+            background: rgba(252, 249, 248, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+
+        .glow-shadow:hover {
+            box-shadow: 0 40px 60px -15px rgba(136, 79, 73, 0.08);
+        }
+
+        .scrolling-text {
+            animation: scroll 30s linear infinite;
+        }
+
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .oval-clip {
+            clip-path: ellipse(45% 50% at 50% 50%);
+        }
+
+        .line-art-icon {
+            stroke: #725a37;
+            stroke-width: 1px;
+            fill: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-surface/40 backdrop-blur-[20px] dark:bg-surface-dim/40 border-b-[0.5px] border-outline-variant/50 shadow-[0_40px_60px_-15px_rgba(136,79,73,0.05)]">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<a class="font-headline-sm text-headline-sm text-on-surface tracking-tighter" href="index.html">SBR SKIN CLINIC</a>
+<div class="hidden md:flex gap-8">
+<a class="text-secondary border-b border-secondary pb-1 font-body-md text-body-md" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300 font-body-md text-body-md" href="treatments.html">Treatments</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300 font-body-md text-body-md" href="about.html">About</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300 font-body-md text-body-md" href="blog.html">Blog</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors duration-300 font-body-md text-body-md" href="blog.html">Contact</a>
+</div>
+<button class="bg-secondary text-surface px-6 py-2.5 rounded-full hover:scale-[1.02] hover:shadow-lg transition-all cubic-bezier(0.22,1,0.36,1) font-accent-label text-accent-label uppercase tracking-widest">
+                Book Now
+            </button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="min-h-screen pt-32 pb-20 mesh-gradient flex items-center relative overflow-hidden">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="order-2 md:order-1">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6 leading-tight">
+                        Reveal Your Most <br/><span class="italic font-light">Radiant Skin</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-md">
+                        Expert dermatology meets scientific precision. Experience personalized care designed for visible, lasting results.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-secondary text-surface px-8 py-4 rounded-full hover:scale-[1.02] hover:shadow-lg transition-all duration-300 font-accent-label text-accent-label uppercase tracking-widest">
+                            Book a Consultation
+                        </button>
+<a href="treatments.html" class="inline-block">
+                            <button class="border border-outline text-primary px-8 py-4 rounded-full hover:bg-primary-container/30 transition-all duration-300 font-accent-label text-accent-label uppercase tracking-widest w-full">
+                                Explore Treatments
+                            </button>
+                        </a>
+</div>
+</div>
+<div class="order-1 md:order-2 flex justify-center">
+<div class="relative w-full max-w-lg">
+<div class="absolute -inset-4 bg-secondary-container/20 rounded-full blur-3xl -z-10"></div>
+<img class="w-full aspect-[4/5] object-cover oval-clip shadow-2xl scale-105 hover:scale-100 transition-transform duration-1000" data-alt="A close-up, high-fashion portrait of a woman with glowing, dew-drenched skin, framed within a vertical oval composition. The lighting is soft and ethereal, mimicking the golden hour with gentle light-leaks. The background is a minimalist, ivory studio setting with subtle warm blush tones. The overall aesthetic is editorial, luxurious, and clean, reflecting premium dermatological care." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeu7d5Buk1vbvOedONZZRBz_ZhQ9xx-C0s5kFusx4r21EkfOc7nz9l9BHBxt8dFKWY-b_Cw0PalrA7hHCk3nA2ghpBA8p8YF9A0kcSVW5iYiCjk17l2CqivNqkwueEJ2srkh0Uc-XEWiWmvO6OT7aJ42TDus8RWgUDeJVFNI0tCPx0Vf6qoggH8N6_AUHxFfSjw65xy7qRqE7hcDyx3ksbEadU_GW5td8wpUUyRyE5awSBr8rlQoul2l8nPTHlbKofiWtsVnf_Zjg"/>
+</div>
+</div>
+</div>
+<!-- Decorative Flora -->
+<div class="absolute bottom-0 left-0 w-64 h-64 opacity-10 pointer-events-none transform translate-x-[-20%] translate-y-[20%]">
+<svg class="line-art-icon w-full h-full" viewbox="0 0 100 100">
+<path d="M50,90 Q50,50 80,20 M50,90 Q50,40 20,10 M50,90 Q40,60 10,60"></path>
+</svg>
+</div>
+</section>
+<!-- Trust Bar -->
+<section class="bg-surface-container py-12 border-y-[0.5px] border-outline-variant/30 overflow-hidden">
+<div class="flex scrolling-text whitespace-nowrap">
+<div class="flex gap-24 items-center px-12">
+<span class="flex items-center gap-3 font-accent-label text-accent-label text-primary uppercase tracking-widest">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">star</span> 5000+ Happy Patients
+                    </span>
+<span class="flex items-center gap-3 font-accent-label text-accent-label text-primary uppercase tracking-widest">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">spa</span> 20+ Expert Treatments
+                    </span>
+<span class="flex items-center gap-3 font-accent-label text-accent-label text-primary uppercase tracking-widest">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">verified</span> Board-Certified
+                    </span>
+<span class="flex items-center gap-3 font-accent-label text-accent-label text-primary uppercase tracking-widest">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">workspace_premium</span> ISO Certified
+                    </span>
+</div>
+<!-- Duplicate for seamless scroll -->
+<div class="flex gap-24 items-center px-12">
+<span class="flex items-center gap-3 font-accent-label text-accent-label text-primary uppercase tracking-widest">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">star</span> 5000+ Happy Patients
+                    </span>
+<span class="flex items-center gap-3 font-accent-label text-accent-label text-primary uppercase tracking-widest">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">spa</span> 20+ Expert Treatments
+                    </span>
+<span class="flex items-center gap-3 font-accent-label text-accent-label text-primary uppercase tracking-widest">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">verified</span> Board-Certified
+                    </span>
+<span class="flex items-center gap-3 font-accent-label text-accent-label text-primary uppercase tracking-widest">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">workspace_premium</span> ISO Certified
+                    </span>
+</div>
+</div>
+</section>
+<!-- Featured Treatments -->
+<section class="py-section-gap max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<p class="font-accent-label text-accent-label text-secondary uppercase tracking-[0.2em] mb-4">Our Expertise</p>
+<h2 class="font-headline-md text-headline-md text-primary">Featured Treatments</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="group relative glass-card p-6 rounded-xl border border-outline-variant/30 glow-shadow transition-all duration-500">
+<div class="overflow-hidden rounded-lg mb-6 aspect-[4/3]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A high-end medical laser device being used on a patient's facial skin. The lighting is clinical yet warm, with a soft ivory and gold color palette. The image captures the precision of the procedure with a shallow depth of field, focusing on the interface between the laser and the skin. The atmosphere is serene and professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzrn6aeot9N2MJ4sMOLWUG_ThpR1L-8T0_uhLDprPQ5MMqsZejSI7mfOal9SlzJ-gpQimWl3X45o3db0Jep6iIN0q3QCIb3w6p09nzsv-Hmqz9mpyHSxAsnJIu8Wlcn_Si9LWSv0q4wL9Y0-YBXeEFXN7Tf8D1LpOQ9lVNpripdzE0eJHGW904bK3WHQLxKbOPNc7_tRamEHKMD5bQp5dNEYZAcguxVCcODZGI1hff4WeDf99pRoowO2B86kijUGsYgbNFRe2t6FA"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Laser Therapy</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Target pigmentation and fine lines with our advanced FDA-approved laser technology.</p>
+<a class="inline-flex items-center font-accent-label text-accent-label text-secondary uppercase tracking-widest group-hover:gap-4 transition-all" href="treatments.html">
+                        Learn More <span class="material-symbols-outlined ml-2 text-[18px]">arrow_forward</span>
+</a>
+</div>
+<!-- Card 2 -->
+<div class="group relative glass-card p-6 rounded-xl border border-outline-variant/30 glow-shadow transition-all duration-500">
+<div class="overflow-hidden rounded-lg mb-6 aspect-[4/3]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A serene spa setting where a chemical peel treatment is being prepared. Glass vials and professional skin care tools are arranged on a white marble surface, illuminated by bright, soft daylight. Subtle rose-blush accents are present in the decor. The visual style is clean, editorial, and minimalist." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTDucuVIfsozEQ6zqJ7pW4FY1caxK0HtA604EBsHAo2_PvGv6fZ42bDElxxUCK-rAfgBAPk6b4E-0DLvOHUxQqyKZfpgydOcXA9lUh7ZDHJuCb58JYcnTEpKWzF8QJIfjps7J-BrIbuRLaLUlQohxIorQMif2pYlokAF0CEybIXeRJ13w8ZHESKfN7MGcEcFNu-T8dSOu2G64wk84kJCqoR1nkMLR-6tlyP-fjy87qWUw7hdbxgXcvDUFckWbCHrRZz2G6tuSHTac"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Chemical Peel</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Resurface your skin for a smoother, clearer complexion using medical-grade exfoliants.</p>
+<a class="inline-flex items-center font-accent-label text-accent-label text-secondary uppercase tracking-widest group-hover:gap-4 transition-all" href="treatments.html">
+                        Learn More <span class="material-symbols-outlined ml-2 text-[18px]">arrow_forward</span>
+</a>
+</div>
+<!-- Card 3 -->
+<div class="group relative glass-card p-6 rounded-xl border border-outline-variant/30 glow-shadow transition-all duration-500">
+<div class="overflow-hidden rounded-lg mb-6 aspect-[4/3]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A close-up of a luxurious anti-aging facial massage. Soft hands are applying a translucent serum to a peaceful patient's face. The lighting is low-key and warm, creating a restorative spa atmosphere. The color palette is composed of soft creams, ivories, and subtle gold highlights. The mood is deeply relaxing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwfA0sMLnpXX5KCmeYMLzHYsuEukqvFq8zLgTX94RyMNfvqodi9jfw375GdE2b81fNKgrUDSdEJfreZyTPG-JkZR0UE4qkzQKgmF1rBdtMBcdXXFc0vSmoV-Yd8Gwb2fTOY0OAt5w5dSY8QBp293IkfZG83YIhUDDI5Sha9RvH-4diF8zDwy5zVdyptFvD46fGyXIGOEebXLDk1CgqRjd7LCGlKAWGnASp5uaUC_mopAbbhLjwtWSmkkC7qBqH_uRgRFFeLLRSr2I"/>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Anti-Aging Facials</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Restorative treatments that blend science and relaxation to lift and firm the skin.</p>
+<a class="inline-flex items-center font-accent-label text-accent-label text-secondary uppercase tracking-widest group-hover:gap-4 transition-all" href="treatments.html">
+                        Learn More <span class="material-symbols-outlined ml-2 text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Why Choose SBR (Zigzag) -->
+<section class="py-section-gap bg-primary-container/30 overflow-hidden">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop space-y-24">
+<div class="flex flex-col md:flex-row items-center gap-16">
+<div class="w-full md:w-1/2">
+<div class="relative">
+<img class="w-full h-[500px] object-cover rounded-xl shadow-lg" data-alt="A modern, high-tech dermatology consultation room with minimalist white furniture and state-of-the-art diagnostic equipment. The room is filled with soft natural light. Large windows reveal a peaceful greenery outside. The interior design reflects scientific precision and luxury serenity with its clean lines and soft ivory tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuC41zJqHbIaVsKSGaAKTDSZvuDwiSRJ58cYndXhxyVyQ5sLZqGcaI39tu1ix7ltlHQq63hbyXDWpsmLlBf2pXtzmKoW4t9L4pm6AmYmhHw3EUE-ImY3stWi_VNR-E-J5FxpH3sMhrixyIlG6bdBiE-MOKeFDGBVeWzuZmOfUZ0SgKZOQ4-8BF8rQNsjnKGCdZ_0_6avJ9SCVBcWo7xQItRhMMoFD-meqWtx1-i3Rr49BSf6qa3Sow3jjcKN-3f4sJxIb8jHmOQTc"/>
+<div class="absolute -top-8 -right-8 w-40 h-40 opacity-20">
+<svg class="line-art-icon w-full h-full" viewbox="0 0 100 100"><circle cx="50" cy="50" r="40"></circle></svg>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/2">
+<span class="font-accent-label text-accent-label text-secondary uppercase tracking-widest mb-6 block">The SBR Philosophy</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Precision Meets Personalization</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 leading-relaxed">
+                            We don't believe in one-size-fits-all solutions. Every treatment plan at SBR is meticulously crafted after a comprehensive digital skin analysis. Our experts combine clinical rigor with an artist's eye for symmetry and natural beauty.
+                        </p>
+<ul class="space-y-4">
+<li class="flex items-center gap-4 font-body-md text-body-md text-primary">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span> Advanced Digital Diagnostics
+                            </li>
+<li class="flex items-center gap-4 font-body-md text-body-md text-primary">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span> Custom Curated Aftercare
+                            </li>
+<li class="flex items-center gap-4 font-body-md text-body-md text-primary">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span> Ethical Medical Practices
+                            </li>
+</ul>
+</div>
+</div>
+<div class="flex flex-col md:flex-row-reverse items-center gap-16">
+<div class="w-full md:w-1/2">
+<img class="w-full h-[500px] object-cover rounded-xl shadow-lg" data-alt="A macro shot of premium skincare ingredients like aloe vera and hyaluronic acid droplets on a soft-focus background. The colors are fresh and organic, dominated by ivories and muted greens. The lighting is high-key and bright, highlighting the purity and scientific quality of the products used in the clinic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjmg6aVgBYLqw4cpzmO5kSR9Tt94pq21-SYOXShr42kxLRSLyNTCzMDrEoJAQf8TYsriw3bw0tLtP3wSJmGWMvCYfsh-nrK-2U8067EwFCtIXIt5tCJVTE53HfdZZsOLvrXBEdSjf1Xy3w1Os0Dv81zppA-lY1BmW2mHnGGaH6xTtSlIwJmnvbpBZpeH_1YsJRdRThfwQZS0iSLiV5nTKDeAJzx_F-lLBGZ8biJS1C32RkwkJERzdHRbH_MEWafeEYF6_6diiu2n0"/>
+</div>
+<div class="w-full md:w-1/2">
+<span class="font-accent-label text-accent-label text-secondary uppercase tracking-widest mb-6 block">Our Commitment</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Proven Scientific Results</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 leading-relaxed">
+                            Backing our treatments with evidence is paramount. We only utilize technologies and products that have been clinically validated to deliver visible improvement in skin texture, tone, and vitality.
+                        </p>
+<div class="grid grid-cols-2 gap-8">
+<div>
+<h4 class="font-headline-sm text-headline-sm text-secondary mb-1">98%</h4>
+<p class="font-accent-label text-accent-label text-on-surface-variant uppercase">Patient Satisfaction</p>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-secondary mb-1">15k+</h4>
+<p class="font-accent-label text-accent-label text-on-surface-variant uppercase">Successful Procedures</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Patient Transformation (Slider) -->
+<section class="py-section-gap max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-16">
+<p class="font-accent-label text-accent-label text-secondary uppercase tracking-[0.2em] mb-4">Real Results</p>
+<h2 class="font-headline-md text-headline-md text-primary">Patient Transformations</h2>
+</div>
+<div class="relative group max-w-4xl mx-auto overflow-hidden rounded-2xl shadow-2xl">
+<div class="flex relative aspect-video">
+<div class="w-1/2 overflow-hidden border-r-2 border-surface relative">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A before-treatment skin close-up showing visible pigmentation and fine lines. The lighting is clear and documentary-style, maintaining a clean medical aesthetic without being overly harsh. The color palette is neutral and professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCM4gx8yDOlyr4BaTqRf0E30O4hkbc3kBzPHQTVn6kXqzit1Ele6nPKvg4IcHBtpnfg2RpDY0L2WWDMnJz8Wqt-jPAr6c_Xo7Y1ExTVCyeK3DTo7LcEHv80sP--IC2Q08QYm4Km1e2t9pAqLptIljeC9WcOFMHcPoPLAk6gCTiX6o6THRPFfR9GXNDHFM-8mRWWbb2RRyFtit1EkLPUwhILT0vfbUJP6KF5BMLQxScgXqBeyn5sX_xWO8ZtqK3BKek-tBFnUmeo0yE"/>
+<div class="absolute bottom-6 left-6 bg-surface/80 backdrop-blur px-4 py-2 rounded-full font-accent-label text-accent-label uppercase">Before</div>
+</div>
+<div class="w-1/2 overflow-hidden relative">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="An after-treatment skin close-up of the same person, showing significantly clearer, smoother, and more radiant skin. The lighting and composition are identical to the 'before' image to maintain scientific validity. The patient's skin appears healthy and glowing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDD4-mDCAZ4n0IfavZLVJLk_R0k2E9q6dageNK51nYFTlA8qwPWht04G34RY82TnGCTeGrc71eOd0F3NhRc8t79pNNk5LLa211nt9UR8cfxpRrWpsjcQbZjTZanrihlb9tjMQXrE70smB5Hy2oACVryRIB2DLbUJTkOV5SihOW4JuhWk3KYCTaoJuNApY5VO1CBKPWn-PssPieBUg_vCS6sq8M8w1l4YOWlFItNq0NhjFS1Cmb1cWzcK-wz77_fo6oy_iFpW7Z57oA"/>
+<div class="absolute bottom-6 right-6 bg-secondary/80 backdrop-blur text-surface px-4 py-2 rounded-full font-accent-label text-accent-label uppercase">After 6 Weeks</div>
+</div>
+</div>
+<!-- Drag Handle Placeholder (Visual only) -->
+<div class="absolute inset-y-0 left-1/2 -ml-0.5 w-1 bg-surface z-10 hidden md:block">
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-surface rounded-full shadow-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-secondary">unfold_more</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-section-gap relative overflow-hidden bg-surface">
+<!-- Bokeh Background -->
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_20%_30%,_rgba(255,180,172,0.1),_transparent_50%),_radial-gradient(circle_at_80%_70%,_rgba(255,246,238,0.2),_transparent_50%)] pointer-events-none"></div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+<div class="text-center mb-16">
+<p class="font-accent-label text-accent-label text-secondary uppercase tracking-[0.2em] mb-4">Kind Words</p>
+<h2 class="font-headline-md text-headline-md text-primary">From Our Patients</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="glass-card p-10 rounded-2xl border border-outline-variant/30 transition-transform duration-500 hover:-translate-y-2">
+<div class="flex text-tertiary mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic mb-8">"The ambiance alone makes me feel better, but the results from my laser treatments have been life-changing. My skin has never looked this clear."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container"></div>
+<div>
+<p class="font-headline-sm text-[18px] text-primary">Elena Rodriguez</p>
+<p class="font-accent-label text-[10px] text-on-surface-variant uppercase">Patient since 2022</p>
+</div>
+</div>
+</div>
+<div class="glass-card p-10 rounded-2xl border border-outline-variant/30 transition-transform duration-500 hover:-translate-y-2">
+<div class="flex text-tertiary mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic mb-8">"Professional, clinical, yet incredibly warm. Dr. Sarah and her team took the time to explain everything. Highly recommend for anyone seeking real care."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-tertiary-container"></div>
+<div>
+<p class="font-headline-sm text-[18px] text-primary">James Chen</p>
+<p class="font-accent-label text-[10px] text-on-surface-variant uppercase">Patient since 2023</p>
+</div>
+</div>
+</div>
+<div class="glass-card p-10 rounded-2xl border border-outline-variant/30 transition-transform duration-500 hover:-translate-y-2">
+<div class="flex text-tertiary mb-6">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic mb-8">"I've tried many clinics, but SBR is on another level. Their bespoke approach to my sensitive skin issues finally gave me the relief I needed."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary-fixed"></div>
+<div>
+<p class="font-headline-sm text-[18px] text-primary">Sarah Miller</p>
+<p class="font-accent-label text-[10px] text-on-surface-variant uppercase">Patient since 2021</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Meet The Doctor -->
+<section class="py-section-gap bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+<div class="relative group">
+<img class="w-full aspect-[3/4] object-cover rounded-xl shadow-2xl transition-all duration-700 group-hover:scale-[1.01]" data-alt="A professional portrait of a female dermatologist in her early 40s with a warm, approachable smile. She is wearing a crisp white medical coat over a professional neutral outfit. She is standing in a brightly lit, modern clinic hallway with soft out-of-focus medical equipment in the background. The lighting is flattering and sophisticated, using the brand's signature ivory and rose-blush tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAR054Q6rCaV4yqn5dY8Bz3fCGcEHkTosddrz2yes2DpN4MOs5EcUvl8GM-6VIjYHfJsW7AqK0r_JIbacBTV6DUBokru2WvWwUcZmNKkl_QUk_qk07P_AtCmV83x5eEAF7L2pev6E8pbXYsjDTAHvKlTgJkDl5NQsPtnBaB1byZQ6HL74pzVAQhVS5ntaK3ZrQMYR9Gl3XAXG1OchFWsckjOcM_wVTYHcw9Sq0t0kBc9tFs2wXgJ19189veM1ib3bXNYWXdS1ZMUF8"/>
+<div class="absolute -bottom-10 -right-10 w-48 h-48 bg-secondary-container/20 rounded-full -z-10 blur-2xl"></div>
+</div>
+<div>
+<span class="font-accent-label text-accent-label text-secondary uppercase tracking-widest mb-6 block">The Founder</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Dr. Sarah B. Roberts</h2>
+<p class="font-accent-label text-accent-label text-on-surface-variant mb-8">MD, FAAD • BOARD-CERTIFIED DERMATOLOGIST</p>
+<div class="w-20 h-0.5 bg-tertiary-fixed-dim mb-10"></div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 leading-relaxed">
+                        With over 15 years of experience in clinical and cosmetic dermatology, Dr. Roberts founded SBR Skin Clinic to bridge the gap between medical science and aesthetic luxury. Her philosophy centers on "Invisible Enhancement"—results that look entirely natural while feeling transformative.
+                    </p>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary">school</span>
+<div>
+<h4 class="font-headline-sm text-[18px] text-primary">Harvard Medical School</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Doctor of Medicine (MD)</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary">workspace_premium</span>
+<div>
+<h4 class="font-headline-sm text-[18px] text-primary">Top 100 Dermatologists</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Global Aesthetic Awards 2023</p>
+</div>
+</div>
+</div>
+<div class="mt-12">
+<img class="h-16 opacity-70" data-alt="A refined, elegant digital signature of 'Dr. Sarah Roberts' in a flowing cursive script. The color is a deep, warm charcoal. The signature sits against a clean ivory background, adding a personal, high-end touch to the brand communication." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAybadAM9W2tp1m8vpnrgli4lPfvSxWKmRMAaTKiGqF9PIIK2Hfq4LrFmf4UA0e_XKHf9i1i43QGe6_tOqXxzLrTR0OqOt-t82T7Bxrl__yM9KOG6PjrMtJwPLSxVQ9yU8JfCdS0Yo5ytCrt1KamxlmoEfFghNzwymiJFxX6cAaB4kC-sqCh3vLqT5OaffejD9O0vSNqcGCdGJgYZooIDTieOAiCBJWZEna8wjlXvEnG4z_LSarEhUyPANM1xqLWGeZQgthRcToH4c"/>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Banner -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap">
+<div class="bg-gradient-to-br from-secondary to-on-secondary-fixed-variant rounded-3xl p-12 md:p-20 text-center relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<svg class="w-full h-full" preserveaspectratio="none" viewbox="0 0 100 100">
+<path d="M0 100 C 20 0, 50 0, 100 100" fill="transparent" stroke="white"></path>
+<path d="M0 50 C 30 10, 70 90, 100 50" fill="transparent" stroke="white"></path>
+</svg>
+</div>
+<div class="relative z-10 max-w-2xl mx-auto">
+<h2 class="font-headline-md text-headline-md text-surface mb-6">Ready to Transform Your Skin?</h2>
+<p class="font-body-lg text-body-lg text-surface/80 mb-10">
+                        Join thousands of patients who have discovered their skin's true potential. Book your comprehensive consultation today.
+                    </p>
+<button class="bg-surface text-secondary px-10 py-5 rounded-full hover:scale-[1.02] hover:shadow-2xl transition-all duration-300 font-accent-label text-accent-label uppercase tracking-[0.2em]">
+                        Book Appointment
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-surface-container-highest border-t-[0.5px] border-outline-variant/30">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="space-y-6">
+<a class="font-headline-sm text-headline-sm text-primary uppercase tracking-tighter block" href="index.html">SBR SKIN CLINIC</a>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs">Scientific precision. Editorial beauty. Your journey to radiant skin starts here.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-secondary hover:text-surface transition-all" href="blog.html">
+<span class="material-symbols-outlined text-[20px]">public</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-primary hover:bg-secondary hover:text-surface transition-all" href="blog.html">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-accent-label text-accent-label text-primary uppercase tracking-widest mb-8">Navigation</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="treatments.html">Treatments</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="about.html">About</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="blog.html">Blog</a></li>
+<li><a class="font-body-md text-body-md text-on-surface-variant hover:text-secondary transition-colors" href="blog.html">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-accent-label text-accent-label text-primary uppercase tracking-widest mb-8">Clinical Hours</h4>
+<ul class="space-y-4 font-body-md text-body-md text-on-surface-variant">
+<li class="flex justify-between"><span>Mon - Fri</span> <span>9:00 - 19:00</span></li>
+<li class="flex justify-between"><span>Saturday</span> <span>10:00 - 16:00</span></li>
+<li class="flex justify-between"><span>Sunday</span> <span>Closed</span></li>
+</ul>
+</div>
+<div>
+<h4 class="font-accent-label text-accent-label text-primary uppercase tracking-widest mb-8">Location</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">122 Aesthetic Plaza, Suite 400<br/>London, UK W1B 2EL</p>
+<a class="font-body-md text-body-md text-secondary underline underline-offset-4" href="blog.html">Get Directions</a>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-8 border-t border-outline-variant/20 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-body-md text-body-md text-on-surface-variant/70 text-sm">© 2024 SBR Skin Clinic. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="font-body-md text-sm text-on-surface-variant/70 hover:text-secondary" href="blog.html">Privacy Policy</a>
+<a class="font-body-md text-sm text-on-surface-variant/70 hover:text-secondary" href="blog.html">Terms of Service</a>
+</div>
+</div>
+</footer>
+<script>
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'ease-out');
+        });
+
+        // Simple smooth scroll for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body></html>

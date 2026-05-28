@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Management Dashboard | SBR Skin Clinic</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=EB+Garamond:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <style>
+        .glass-card {
+            background: rgba(252, 249, 248, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .glow-shadow {
+            box-shadow: 0 40px 60px -15px rgba(136, 79, 73, 0.08);
+        }
+    </style>
+    <script id="tailwind-config">
+      tailwind.config = {
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#faf7f2",
+                    "inverse-primary": "#c8c6c2",
+                    "on-secondary-fixed-variant": "#6c3833",
+                    "on-tertiary-fixed-variant": "#594321",
+                    "error-container": "#ffdad6",
+                    "surface-container": "#f0eded",
+                    "on-tertiary": "#ffffff",
+                    "secondary-container": "#ffb4ac",
+                    "tertiary-container": "#fff6ee",
+                    "surface-tint": "#5f5e5b",
+                    "on-surface": "#1b1c1c",
+                    "tertiary-fixed-dim": "#e1c296",
+                    "on-primary-fixed-variant": "#474743",
+                    "error": "#ba1a1a",
+                    "secondary-fixed-dim": "#ffb4ac",
+                    "on-error-container": "#93000a",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-on-surface": "#f3f0f0",
+                    "primary": "#5f5e5b",
+                    "surface": "#fcf9f8",
+                    "outline-variant": "#c8c7be",
+                    "on-tertiary-container": "#876d48",
+                    "tertiary-fixed": "#ffddb0",
+                    "on-secondary-container": "#7a433e",
+                    "outline": "#787770",
+                    "primary-fixed": "#e5e2dd",
+                    "on-background": "#1b1c1c",
+                    "tertiary": "#725a37",
+                    "on-secondary": "#ffffff",
+                    "background": "#fcf9f8",
+                    "surface-variant": "#e4e2e1",
+                    "surface-container-high": "#eae7e7",
+                    "on-primary-container": "#72716d",
+                    "on-primary": "#ffffff",
+                    "secondary": "#884f49",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed": "#1c1c19",
+                    "surface-container-highest": "#e4e2e1",
+                    "inverse-surface": "#303030",
+                    "surface-bright": "#fcf9f8",
+                    "on-secondary-fixed": "#360e0b",
+                    "secondary-fixed": "#ffdad6",
+                    "on-surface-variant": "#474741",
+                    "on-tertiary-fixed": "#281800",
+                    "surface-container-low": "#f6f3f2",
+                    "surface-dim": "#dcd9d9",
+                    "primary-fixed-dim": "#c8c6c2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "accent-label": ["DM Sans"],
+                    "headline-md": ["EB Garamond"],
+                    "body-md": ["DM Sans"],
+                    "display-lg": ["EB Garamond"]
+            }
+          }
+        }
+      }
+    </script>
+</head>
+<body class="bg-background text-on-surface min-h-screen selection:bg-secondary-container selection:text-on-secondary-container flex flex-col">
+
+<!-- Top Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md border-b-[0.5px] border-outline-variant/50">
+    <div class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+        <a class="font-headline-sm text-2xl text-on-surface tracking-tighter" href="index.html">SBR CLINIC ADMIN</a>
+        <div class="flex gap-4">
+            <a class="text-on-surface-variant hover:text-secondary transition-colors duration-300 font-body-md text-sm" href="index.html">View Clinic Site</a>
+        </div>
+    </div>
+</nav>
+
+<main class="flex-1 pt-24 pb-16 px-8 max-w-7xl w-full mx-auto">
+    <!-- Header -->
+    <div class="mb-10">
+        <h1 class="font-display-lg text-4xl text-primary mb-2">Management Dashboard</h1>
+        <p class="font-body-md text-on-surface-variant/80">Real-time patient bookings, messages, and audience growth metrics.</p>
+    </div>
+
+    <!-- Stats summary -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+        <div class="glass-card p-6 rounded-xl border border-outline-variant/30 flex items-center gap-4">
+            <div class="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center text-secondary">
+                <span class="material-symbols-outlined">calendar_today</span>
+            </div>
+            <div>
+                <p class="font-accent-label text-[10px] text-on-surface-variant uppercase tracking-widest">Total Bookings</p>
+                <h3 id="stats-bookings" class="font-headline-sm text-2xl text-primary font-bold">0</h3>
+            </div>
+        </div>
+        
+        <div class="glass-card p-6 rounded-xl border border-outline-variant/30 flex items-center gap-4">
+            <div class="w-12 h-12 rounded-full bg-tertiary/10 flex items-center justify-center text-tertiary">
+                <span class="material-symbols-outlined">mail</span>
+            </div>
+            <div>
+                <p class="font-accent-label text-[10px] text-on-surface-variant uppercase tracking-widest">Messages</p>
+                <h3 id="stats-contacts" class="font-headline-sm text-2xl text-primary font-bold">0</h3>
+            </div>
+        </div>
+
+        <div class="glass-card p-6 rounded-xl border border-outline-variant/30 flex items-center gap-4">
+            <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined">group</span>
+            </div>
+            <div>
+                <p class="font-accent-label text-[10px] text-on-surface-variant uppercase tracking-widest">Subscribers</p>
+                <h3 id="stats-newsletters" class="font-headline-sm text-2xl text-primary font-bold">0</h3>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tabs Container -->
+    <div class="glass-card border border-outline-variant/30 rounded-2xl overflow-hidden">
+        <!-- Tabs headers -->
+        <div class="flex border-b border-outline-variant/20 bg-surface-container-low/50">
+            <button id="tab-btn-bookings" class="px-8 py-5 font-accent-label text-accent-label uppercase tracking-widest text-secondary border-b-2 border-secondary" onclick="switchTab('bookings')">Bookings</button>
+            <button id="tab-btn-contacts" class="px-8 py-5 font-accent-label text-accent-label uppercase tracking-widest text-on-surface-variant hover:text-secondary transition-colors" onclick="switchTab('contacts')">Messages</button>
+            <button id="tab-btn-newsletters" class="px-8 py-5 font-accent-label text-accent-label uppercase tracking-widest text-on-surface-variant hover:text-secondary transition-colors" onclick="switchTab('newsletters')">Newsletter</button>
+        </div>
+
+        <!-- Bookings Tab Content -->
+        <div id="tab-content-bookings" class="p-6">
+            <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="border-b border-outline-variant/30 font-accent-label text-[11px] text-on-surface-variant/80 uppercase tracking-wider">
+                            <th class="pb-4 font-medium">Patient Info</th>
+                            <th class="pb-4 font-medium">Treatment Requested</th>
+                            <th class="pb-4 font-medium">Schedule</th>
+                            <th class="pb-4 font-medium">Status</th>
+                            <th class="pb-4 font-medium text-right">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="bookings-list" class="divide-y divide-outline-variant/10">
+                        <tr>
+                            <td colspan="5" class="py-8 text-center text-on-surface-variant font-body-md">Loading bookings...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Contact Messages Tab Content -->
+        <div id="tab-content-contacts" class="p-6 hidden">
+            <div class="space-y-4" id="contacts-list">
+                <p class="py-8 text-center text-on-surface-variant font-body-md">Loading messages...</p>
+            </div>
+        </div>
+
+        <!-- Newsletter Tab Content -->
+        <div id="tab-content-newsletters" class="p-6 hidden">
+            <div class="max-w-xl">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="border-b border-outline-variant/30 font-accent-label text-[11px] text-on-surface-variant/80 uppercase tracking-wider">
+                            <th class="pb-4 font-medium">Email Address</th>
+                            <th class="pb-4 font-medium">Subscribed Date</th>
+                        </tr>
+                    </thead>
+                    <tbody id="newsletters-list" class="divide-y divide-outline-variant/10">
+                        <tr>
+                            <td colspan="2" class="py-8 text-center text-on-surface-variant font-body-md">Loading subscribers...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="bg-surface-container-low border-t border-outline-variant/20 py-6 text-center text-xs text-on-surface-variant/60">
+    <p>© 2024 SBR Skin Clinic. All admin capabilities reserved.</p>
+</footer>
+
+<script>
+    let activeTab = 'bookings';
+
+    document.addEventListener('DOMContentLoaded', () => {
+        fetchDashboardData();
+    });
+
+    async function fetchDashboardData() {
+        try {
+            const [bRes, cRes, nRes] = await Promise.all([
+                fetch('/api/bookings'),
+                fetch('/api/contact'),
+                fetch('/api/newsletter')
+            ]);
+
+            if (bRes.ok && cRes.ok && nRes.ok) {
+                const bookings = await bRes.json();
+                const contacts = await cRes.json();
+                const newsletters = await nRes.json();
+
+                renderBookings(bookings);
+                renderContacts(contacts);
+                renderNewsletters(newsletters);
+                updateStats(bookings.length, contacts.length, newsletters.length);
+            }
+        } catch (error) {
+            console.error('Error fetching dashboard records:', error);
+        }
+    }
+
+    function updateStats(bCount, cCount, nCount) {
+        document.getElementById('stats-bookings').textContent = bCount;
+        document.getElementById('stats-contacts').textContent = cCount;
+        document.getElementById('stats-newsletters').textContent = nCount;
+    }
+
+    function renderBookings(bookings) {
+        const tbody = document.getElementById('bookings-list');
+        if (!bookings.length) {
+            tbody.innerHTML = `<tr><td colspan="5" class="py-8 text-center text-on-surface-variant/70 font-body-md">No appointments booked yet.</td></tr>`;
+            return;
+        }
+
+        tbody.innerHTML = bookings.map(b => {
+            let statusBadge = '';
+            if (b.status === 'confirmed') {
+                statusBadge = `<span class="bg-green-50 text-green-700 border border-green-200 px-2.5 py-0.5 rounded-full text-xs font-accent-label uppercase">Confirmed</span>`;
+            } else if (b.status === 'cancelled') {
+                statusBadge = `<span class="bg-red-50 text-red-700 border border-red-200 px-2.5 py-0.5 rounded-full text-xs font-accent-label uppercase">Cancelled</span>`;
+            } else {
+                statusBadge = `<span class="bg-yellow-50 text-yellow-700 border border-yellow-200 px-2.5 py-0.5 rounded-full text-xs font-accent-label uppercase">Pending</span>`;
+            }
+
+            return `
+                <tr class="hover:bg-primary-container/20">
+                    <td class="py-4">
+                        <div class="font-medium text-primary">${b.name}</div>
+                        <div class="text-xs text-on-surface-variant">${b.email} • ${b.phone}</div>
+                    </td>
+                    <td class="py-4 font-body-md text-sm text-on-surface-variant">${b.treatment}</td>
+                    <td class="py-4 text-sm">
+                        <div class="text-primary">${b.date}</div>
+                        <div class="text-xs text-on-surface-variant">${b.time}</div>
+                    </td>
+                    <td class="py-4">${statusBadge}</td>
+                    <td class="py-4 text-right">
+                        ${b.status !== 'confirmed' ? `<button onclick="updateBookingStatus('${b.id}', 'confirmed')" class="text-xs font-accent-label text-green-700 hover:text-green-900 border border-green-200 hover:bg-green-50 px-3 py-1.5 rounded-full mr-2 transition-all">Confirm</button>` : ''}
+                        ${b.status !== 'cancelled' ? `<button onclick="updateBookingStatus('${b.id}', 'cancelled')" class="text-xs font-accent-label text-red-700 hover:text-red-900 border border-red-200 hover:bg-red-50 px-3 py-1.5 rounded-full transition-all">Cancel</button>` : ''}
+                    </td>
+                </tr>
+            `;
+        }).join('');
+    }
+
+    async function updateBookingStatus(id, status) {
+        try {
+            const res = await fetch(`/api/bookings/${id}`, {
+                method: 'PATCH',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ status })
+            });
+            if (res.ok) {
+                fetchDashboardData();
+            }
+        } catch (error) {
+            console.error('Error updating status:', error);
+        }
+    }
+
+    function renderContacts(contacts) {
+        const list = document.getElementById('contacts-list');
+        if (!contacts.length) {
+            list.innerHTML = `<p class="py-8 text-center text-on-surface-variant/70 font-body-md">No messages received yet.</p>`;
+            return;
+        }
+
+        list.innerHTML = contacts.map(c => `
+            <div class="bg-surface p-6 rounded-xl border border-outline-variant/20 hover:border-secondary/30 transition-all duration-300">
+                <div class="flex justify-between items-start mb-3">
+                    <div>
+                        <h4 class="font-headline-sm text-lg text-primary">${c.subject}</h4>
+                        <p class="text-xs text-on-surface-variant mt-0.5">From: <strong>${c.name}</strong> (${c.email})</p>
+                    </div>
+                    <span class="text-[10px] font-accent-label text-on-surface-variant/60 uppercase">${new Date(c.createdAt).toLocaleDateString()}</span>
+                </div>
+                <p class="text-sm font-body-md text-on-surface-variant leading-relaxed bg-[#fcf9f8]/60 p-3.5 rounded border-[0.5px] border-outline-variant/10">${c.message}</p>
+            </div>
+        `).join('');
+    }
+
+    function renderNewsletters(newsletters) {
+        const tbody = document.getElementById('newsletters-list');
+        if (!newsletters.length) {
+            tbody.innerHTML = `<tr><td colspan="2" class="py-8 text-center text-on-surface-variant/70 font-body-md">No subscribers yet.</td></tr>`;
+            return;
+        }
+
+        tbody.innerHTML = newsletters.map(n => `
+            <tr>
+                <td class="py-3 font-body-md text-sm text-primary font-medium">${n.email}</td>
+                <td class="py-3 text-sm text-on-surface-variant">${new Date(n.subscribedAt).toLocaleString()}</td>
+            </tr>
+        `).join('');
+    }
+
+    function switchTab(tabId) {
+        // Toggle tab buttons styles
+        ['bookings', 'contacts', 'newsletters'].forEach(t => {
+            const btn = document.getElementById(`tab-btn-${t}`);
+            const content = document.getElementById(`tab-content-${t}`);
+            
+            if (t === tabId) {
+                btn.classList.add('text-secondary', 'border-b-2', 'border-secondary');
+                btn.classList.remove('text-on-surface-variant');
+                content.classList.remove('hidden');
+            } else {
+                btn.classList.remove('text-secondary', 'border-b-2', 'border-secondary');
+                btn.classList.add('text-on-surface-variant');
+                content.classList.add('hidden');
+            }
+        });
+        
+        activeTab = tabId;
+    }
+</script>
+</body>
+</html>
