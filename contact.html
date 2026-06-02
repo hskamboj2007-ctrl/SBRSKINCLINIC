@@ -1,26 +1,25 @@
 <!DOCTYPE html>
-
-<html class="scroll-smooth" lang="en"><head>
+<html class="scroll-smooth" lang="en">
+<head>
     <script src="/booking.js" type="module" defer></script>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Contact Us | SBR Skin Clinic</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<style>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Contact Us | Sample Dental Clinic</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <style>
         body {
-            background-color: #fcf9f8;
+            background-color: #f6f9fa;
             -webkit-font-smoothing: antialiased;
         }
         .glass-card {
-            background: rgba(255, 255, 255, 0.4);
+            background: rgba(255, 255, 255, 0.45);
             backdrop-filter: blur(20px);
             -webkit-backdrop-filter: blur(20px);
         }
         .glow-shadow {
-            box-shadow: 0 40px 60px -15px rgba(136, 79, 73, 0.08);
+            box-shadow: 0 40px 60px -15px rgba(42, 142, 158, 0.08);
         }
         .wavy-divider {
             aspect-ratio: 960/100;
@@ -28,7 +27,7 @@
             background-repeat: no-repeat;
             background-position: center;
             background-size: cover;
-            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 960 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 100V0q120 40 240 40t240-40 240 40 240-40v100Z' fill='%23fcf9f8'/%3E%3C/svg%3E");
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 960 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 100V0q120 40 240 40t240-40 240 40t240-40v100Z' fill='%23f6f9fa'/%3E%3C/svg%3E");
         }
         .custom-scrollbar::-webkit-scrollbar {
             width: 4px;
@@ -37,67 +36,67 @@
             background: transparent;
         }
         .custom-scrollbar::-webkit-scrollbar-thumb {
-            background: #884f49;
+            background: #2a8e9e;
             border-radius: 10px;
         }
         .input-ghost:focus {
             outline: none;
-            border-bottom-color: rgba(114, 90, 55, 1);
+            border-bottom-color: rgba(42, 142, 158, 1);
         }
     </style>
-<script id="tailwind-config">
+    <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
             theme: {
                 extend: {
                     "colors": {
-                        "secondary": "#884f49",
-                        "on-primary-fixed-variant": "#474743",
-                        "primary": "#5f5e5b",
-                        "inverse-surface": "#303030",
-                        "tertiary": "#725a37",
+                        "secondary": "#2a8e9e",
+                        "on-primary-fixed-variant": "#2c3f47",
+                        "primary": "#1e3b47",
+                        "inverse-surface": "#222f35",
+                        "tertiary": "#bfa175",
                         "on-error-container": "#93000a",
-                        "tertiary-fixed-dim": "#e1c296",
-                        "surface-variant": "#e4e2e1",
+                        "tertiary-fixed-dim": "#d5be9b",
+                        "surface-variant": "#e0eaec",
                         "error-container": "#ffdad6",
                         "error": "#ba1a1a",
-                        "surface-dim": "#dcd9d9",
+                        "surface-dim": "#d5e0e3",
                         "on-tertiary": "#ffffff",
                         "on-error": "#ffffff",
-                        "primary-fixed": "#e5e2dd",
-                        "surface-container": "#f0eded",
-                        "on-tertiary-fixed": "#281800",
-                        "on-background": "#1b1c1c",
-                        "primary-container": "#faf7f2",
-                        "on-surface-variant": "#474741",
-                        "secondary-fixed": "#ffdad6",
-                        "tertiary-container": "#fff6ee",
-                        "surface-tint": "#5f5e5b",
-                        "outline-variant": "#c8c7be",
+                        "primary-fixed": "#d6e3e5",
+                        "surface-container": "#e9f0f2",
+                        "on-tertiary-fixed": "#332308",
+                        "on-background": "#121e24",
+                        "primary-container": "#e6f0f2",
+                        "on-surface-variant": "#3d5059",
+                        "secondary-fixed": "#d5f2f5",
+                        "tertiary-container": "#f9f4ec",
+                        "surface-tint": "#2a8e9e",
+                        "outline-variant": "#ccd7db",
                         "on-primary": "#ffffff",
-                        "primary-fixed-dim": "#c8c6c2",
-                        "inverse-primary": "#c8c6c2",
-                        "on-surface": "#1b1c1c",
-                        "on-primary-container": "#72716d",
-                        "on-secondary-fixed-variant": "#6c3833",
-                        "background": "#fcf9f8",
-                        "on-secondary-fixed": "#360e0b",
-                        "on-tertiary-fixed-variant": "#594321",
-                        "on-secondary-container": "#7a433e",
+                        "primary-fixed-dim": "#b0c8cb",
+                        "inverse-primary": "#98b4b9",
+                        "on-surface": "#121e24",
+                        "on-primary-container": "#3d545e",
+                        "on-secondary-fixed-variant": "#1d5761",
+                        "background": "#f6f9fa",
+                        "on-secondary-fixed": "#052024",
+                        "on-tertiary-fixed-variant": "#6e5731",
+                        "on-secondary-container": "#0e3e46",
                         "surface-container-lowest": "#ffffff",
-                        "surface-container-highest": "#e4e2e1",
-                        "surface": "#fcf9f8",
-                        "on-primary-fixed": "#1c1c19",
-                        "tertiary-fixed": "#ffddb0",
-                        "secondary-container": "#ffb4ac",
-                        "surface-bright": "#fcf9f8",
-                        "secondary-fixed-dim": "#ffb4ac",
-                        "surface-container-low": "#f6f3f2",
-                        "surface-container-high": "#eae7e7",
-                        "outline": "#787770",
-                        "inverse-on-surface": "#f3f0f0",
+                        "surface-container-highest": "#dce7e9",
+                        "surface": "#f6f9fa",
+                        "on-primary-fixed": "#091114",
+                        "tertiary-fixed": "#ebd6b7",
+                        "secondary-container": "#bfe3e7",
+                        "surface-bright": "#f6f9fa",
+                        "secondary-fixed-dim": "#bfe3e7",
+                        "surface-container-low": "#f0f5f7",
+                        "surface-container-high": "#e3ecef",
+                        "outline": "#6f838c",
+                        "inverse-on-surface": "#edf3f5",
                         "on-secondary": "#ffffff",
-                        "on-tertiary-container": "#876d48"
+                        "on-tertiary-container": "#907955"
                     },
                     "borderRadius": {
                         "DEFAULT": "0.125rem",
@@ -138,9 +137,9 @@
 </head>
 <body class="text-on-surface">
 <!-- Top Navigation -->
-<header class="bg-surface/40 backdrop-blur-[20px] dark:bg-surface-dim/40 fixed top-0 w-full z-50 border-b-[0.5px] border-outline-variant/50 shadow-[0_40px_60px_-15px_rgba(136,79,73,0.05)]">
+<header class="bg-surface/40 backdrop-blur-[20px] dark:bg-surface-dim/40 fixed top-0 w-full z-50 border-b-[0.5px] border-outline-variant/50 shadow-[0_40px_60px_-15px_rgba(42,142,158,0.05)]">
 <div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
-<a class="font-headline-sm text-headline-sm text-on-surface tracking-tighter block" href="index.html">SBR SKIN CLINIC</a>
+<a class="font-headline-sm text-headline-sm text-on-surface tracking-tighter block" href="index.html">SAMPLE DENTAL CLINIC</a>
 <nav class="hidden md:flex gap-8">
 <a class="text-on-surface-variant hover:text-secondary transition-colors duration-300 font-body-md text-body-md" href="index.html">Home</a>
 <a class="text-on-surface-variant hover:text-secondary transition-colors duration-300 font-body-md text-body-md" href="treatments.html">Treatments</a>
@@ -155,7 +154,7 @@
 <!-- Hero Section -->
 <section class="relative h-[614px] flex items-center justify-center overflow-hidden">
 <div class="absolute inset-0 z-0">
-<img class="w-full h-full object-cover grayscale-[20%] opacity-80" data-alt="A serene luxury medical aesthetic clinic lobby with soft warm lighting, ivory colored architectural curves, and large windows revealing a soft morning glow. The atmosphere is clinical yet deeply restorative, featuring high-end minimalist furniture and subtle botanical touches. Deep rose and gold accents are softly visible in the decor elements." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3IqCSkKyNdG67PP5JE2PzL_4w2lkioV68uSGC3b0pMue4VF0tYjTaeE76WXIQLyiYrDUsUsPOlufj7pJCJuv8QuSVsuALSj4mnOklLcaaVAnTL0uOqlwk8DHws3rCQdlVOqVsnTEFuGU8JARSAd6hKm8tJHBM4or9FBnv8F_6ClSy_nfDkTFfvru75WeP6L9q6wCcLtBb3toobzMn8ehEF6MdeyeRgiYwganrzWXoiDcR1CysIGIU9mp9-M3yzN8ppyW3nfhOP1A"/>
+<img class="w-full h-full object-cover grayscale-[20%] opacity-80" data-alt="A bright clinical reception area with minimalist furnishings." src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80"/>
 <div class="absolute inset-0 bg-primary/20"></div>
 </div>
 <div class="relative z-10 text-center px-margin-mobile">
@@ -167,37 +166,36 @@
 <!-- Contact Info Cards -->
 <section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-section-gap relative">
 <div class="absolute -top-20 -left-10 opacity-10 pointer-events-none">
-<!-- Botanical Motif Placeholder -->
 <svg fill="none" height="300" viewbox="0 0 100 100" width="300" xmlns="http://www.w3.org/2000/svg">
-<path d="M50 95C50 95 30 75 30 50C30 25 50 5 50 5C50 5 70 25 70 50C70 75 50 95 50 95Z" stroke="#884f49" stroke-width="0.5"></path>
-<path d="M50 5C50 5 65 30 65 50C65 70 50 95 50 95" stroke="#884f49" stroke-width="0.5"></path>
-<path d="M35 30Q50 45 65 30" stroke="#884f49" stroke-width="0.5"></path>
+<path d="M50 95C50 95 30 75 30 50C30 25 50 5 50 5C50 5 70 25 70 50C70 75 50 95 50 95Z" stroke="#2a8e9e" stroke-width="0.5"></path>
+<path d="M50 5C50 5 65 30 65 50C65 70 50 95 50 95" stroke="#2a8e9e" stroke-width="0.5"></path>
+<path d="M35 30Q50 45 65 30" stroke="#2a8e9e" stroke-width="0.5"></path>
 </svg>
 </div>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
 <!-- Address -->
 <div class="glass-card glow-shadow p-8 flex flex-col items-center text-center border-[0.5px] border-outline-variant/50 transition-all duration-500 hover:scale-[1.02]">
 <div class="mb-6 text-secondary">
-<span class="material-symbols-outlined !text-4xl" data-icon="location_on">location_on</span>
+<span class="material-symbols-outlined !text-4xl">location_on</span>
 </div>
 <h3 class="font-headline-sm text-headline-sm mb-2">Visit Us</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">124 Serenity Square<br/>London, SW1A 1AA</p>
+<p class="font-body-md text-body-md text-on-surface-variant">3627/135 Soi Trok Nok Khet<br/>Bang Kho Laem, Bangkok 10120</p>
 </div>
 <!-- Phone -->
 <div class="glass-card glow-shadow p-8 flex flex-col items-center text-center border-[0.5px] border-outline-variant/50 transition-all duration-500 hover:scale-[1.02]">
 <div class="mb-6 text-secondary">
-<span class="material-symbols-outlined !text-4xl" data-icon="call">call</span>
+<span class="material-symbols-outlined !text-4xl">call</span>
 </div>
 <h3 class="font-headline-sm text-headline-sm mb-2">Call Us</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">Main: +44 20 7946 0123<br/>WhatsApp: Available Below</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Main: 063-962-4461<br/>WhatsApp: Available Below</p>
 </div>
 <!-- Email -->
 <div class="glass-card glow-shadow p-8 flex flex-col items-center text-center border-[0.5px] border-outline-variant/50 transition-all duration-500 hover:scale-[1.02]">
 <div class="mb-6 text-secondary">
-<span class="material-symbols-outlined !text-4xl" data-icon="mail">mail</span>
+<span class="material-symbols-outlined !text-4xl">mail</span>
 </div>
 <h3 class="font-headline-sm text-headline-sm mb-2">Email Us</h3>
-<p class="font-body-md text-body-md text-on-surface-variant">hello@sbrskin.clinic<br/>support@sbrskin.clinic</p>
+<p class="font-body-md text-body-md text-on-surface-variant">hello@sampledental.clinic<br/>support@sampledental.clinic</p>
 </div>
 </div>
 </section>
@@ -206,7 +204,7 @@
 <!-- Contact Form -->
 <div class="lg:col-span-7">
 <p class="font-accent-label text-accent-label text-tertiary mb-2 uppercase tracking-widest">Inquiry Form</p>
-<h2 class="font-headline-md text-headline-md mb-12">How can we help your skin glow?</h2>
+<h2 class="font-headline-md text-headline-md mb-12">How can we help your smile shine?</h2>
 <form id="contact-form" class="space-y-10">
 <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
 <div class="relative group">
@@ -221,7 +219,7 @@
 <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
 <div class="relative group">
 <label class="font-accent-label text-accent-label text-on-surface-variant mb-2 block uppercase">Phone Number</label>
-<input class="w-full bg-transparent border-t-0 border-x-0 border-b border-outline-variant/30 py-2 font-body-md text-body-md input-ghost focus:ring-0 transition-all" id="c-phone" placeholder="+44 000 000 000" type="tel"/>
+<input class="w-full bg-transparent border-t-0 border-x-0 border-b border-outline-variant/30 py-2 font-body-md text-body-md input-ghost focus:ring-0 transition-all" id="c-phone" placeholder="063-962-4461" type="tel"/>
 </div>
 <div class="relative group">
 <label class="font-accent-label text-accent-label text-on-surface-variant mb-2 block uppercase">Subject</label>
@@ -235,7 +233,7 @@
 </div>
 <div class="relative group">
 <label class="font-accent-label text-accent-label text-on-surface-variant mb-2 block uppercase">Your Message</label>
-<textarea class="w-full bg-transparent border-t-0 border-x-0 border-b border-outline-variant/30 py-2 font-body-md text-body-md input-ghost focus:ring-0 transition-all resize-none" id="c-message" placeholder="Tell us more about your skin goals..." rows="4" required></textarea>
+<textarea class="w-full bg-transparent border-t-0 border-x-0 border-b border-outline-variant/30 py-2 font-body-md text-body-md input-ghost focus:ring-0 transition-all resize-none" id="c-message" placeholder="Tell us more about your dental goals or concerns..." rows="4" required></textarea>
 </div>
 <div class="pt-4">
 <button class="bg-secondary text-on-secondary px-10 py-4 font-accent-label text-accent-label uppercase tracking-widest hover:scale-[1.02] hover:shadow-xl transition-all cubic-bezier(0.22,1,0.36,1) active:scale-95 duration-200" type="submit">
@@ -270,20 +268,20 @@
 <div class="flex justify-center gap-8">
 <a class="text-tertiary hover:text-secondary transition-all transform hover:-translate-y-1" href="#">
 <svg class="w-7 h-7 fill-current" viewbox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
-</a>
-<a class="text-tertiary hover:text-secondary transition-all transform hover:-translate-y-1" href="#">
-<svg class="w-7 h-7 fill-current" viewbox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"></path></svg>
-</a>
-<a class="text-tertiary hover:text-secondary transition-all transform hover:-translate-y-1" href="#">
-<svg class="w-7 h-7 fill-current" viewbox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
-</a>
-</div>
-</div>
-</div>
-</section>
-<!-- Full Width Map -->
+271: </a>
+272: <a class="text-tertiary hover:text-secondary transition-all transform hover:-translate-y-1" href="#">
+273: <svg class="w-7 h-7 fill-current" viewbox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"></path></svg>
+274: </a>
+275: <a class="text-tertiary hover:text-secondary transition-all transform hover:-translate-y-1" href="#">
+276: <svg class="w-7 h-7 fill-current" viewbox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+277: </a>
+278: </div>
+279: </div>
+280: </div>
+281: </section>
+<!-- Full Width Map (Bang Kho Laem Area, Bangkok) -->
 <section class="w-full h-[500px] relative grayscale hover:grayscale-0 transition-all duration-1000">
-<iframe allowfullscreen="" class="w-full h-full border-0" data-location="London" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2483.5404230551285!2d-0.1298516!3d51.503324!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487604c549646c2d%3A0x67394d693086a9a!2sWestminster%20Abbey!5e0!3m2!1sen!2suk!4v1715600000000!5m2!1sen!2suk">
+<iframe allowfullscreen="" class="w-full h-full border-0" data-location="Bangkok" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15505.748375990263!2d100.49129525!3d13.69229865!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30e2a229a1b1ec45%3A0xc316ab50c5a2c2ef!2sBang%20Kho%20Laem%2C%20Bangkok!5e0!3m2!1sen!2sth!4v1715600000000!5m2!1sen!2sth">
 </iframe>
 <!-- Palette Overlay -->
 <div class="absolute inset-0 bg-secondary/10 pointer-events-none mix-blend-multiply"></div>
@@ -293,8 +291,8 @@
 <footer class="bg-surface-container-low dark:bg-surface-container-highest border-t-[0.5px] border-outline-variant/30">
 <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto">
 <div class="col-span-1 md:col-span-1">
-<a class="font-headline-sm text-headline-sm text-primary uppercase block" href="index.html">SBR Skin Clinic</a>
-<p class="font-body-md text-body-md text-on-surface-variant mt-4">Pioneering clinical excellence with a touch of restorative serenity.</p>
+<a class="font-headline-sm text-headline-sm text-primary uppercase block" href="index.html">Sample Dental Clinic</a>
+<p class="font-body-md text-body-md text-on-surface-variant mt-4">Pioneering clinical excellence with a touch of patient comfort.</p>
 </div>
 <div class="flex flex-col gap-3">
 <h4 class="font-accent-label text-accent-label text-tertiary uppercase tracking-widest mb-2">Explore</h4>
@@ -319,11 +317,11 @@
 </div>
 </div>
 <div class="px-margin-mobile md:px-margin-desktop py-8 border-t border-outline-variant/10 text-center">
-<p class="font-body-md text-body-md text-on-surface-variant/70">© 2024 SBR Skin Clinic. All rights reserved.</p>
+<p class="font-body-md text-body-md text-on-surface-variant/70">© 2024 Sample Dental Clinic. All rights reserved.</p>
 </div>
 </footer>
 <!-- Sticky WhatsApp Button -->
-<a class="fixed bottom-8 right-8 z-[100] bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all duration-300 flex items-center justify-center group" href="https://wa.me/442079460123" target="_blank">
+<a class="fixed bottom-8 right-8 z-[100] bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all duration-300 flex items-center justify-center group" href="https://wa.me/66639624461" target="_blank">
 <span class="material-symbols-outlined !text-3xl" style="font-variation-settings: 'FILL' 1;">chat</span>
 <span class="max-w-0 overflow-hidden group-hover:max-w-xs group-hover:ml-3 transition-all duration-500 font-accent-label text-xs uppercase whitespace-nowrap">Chat on WhatsApp</span>
 </a>
@@ -351,4 +349,5 @@
             }
         });
     </script>
-</body></html>
+</body>
+</html>

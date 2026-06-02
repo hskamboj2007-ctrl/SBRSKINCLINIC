@@ -1,32 +1,31 @@
 <!DOCTYPE html>
-
-<html class="light" lang="en"><head>
+<html class="light" lang="en">
+<head>
     <script src="/booking.js" type="module" defer></script>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>About Us | SBR SKIN CLINIC</title>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<style>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>About Us | Sample Dental Clinic</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <style>
         .material-symbols-outlined {
             font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
         }
         .glass-card {
-            background: rgba(255, 255, 255, 0.4);
+            background: rgba(255, 255, 255, 0.45);
             backdrop-filter: blur(20px);
             -webkit-backdrop-filter: blur(20px);
         }
         .glow-shadow {
-            box-shadow: 0 40px 60px -15px rgba(136, 79, 73, 0.08);
+            box-shadow: 0 40px 60px -15px rgba(42, 142, 158, 0.08);
         }
         .timeline-dot::after {
             content: '';
             position: absolute;
             width: 8px;
             height: 8px;
-            background: #725a37; /* Accent Gold */
+            background: #bfa175; /* Accent Gold */
             border-radius: 50%;
             left: 50%;
             transform: translateX(-50%);
@@ -48,59 +47,59 @@
             pointer-events: none;
         }
     </style>
-<script id="tailwind-config">
+    <script id="tailwind-config">
       tailwind.config = {
         darkMode: "class",
         theme: {
           extend: {
             "colors": {
-                "primary-container": "#faf7f2",
-                "inverse-primary": "#c8c6c2",
-                "on-secondary-fixed-variant": "#6c3833",
-                "on-tertiary-fixed-variant": "#594321",
+                "primary-container": "#e6f0f2",
+                "inverse-primary": "#98b4b9",
+                "on-secondary-fixed-variant": "#1d5761",
+                "on-tertiary-fixed-variant": "#6e5731",
                 "error-container": "#ffdad6",
-                "surface-container": "#f0eded",
+                "surface-container": "#e9f0f2",
                 "on-tertiary": "#ffffff",
-                "secondary-container": "#ffb4ac",
-                "tertiary-container": "#fff6ee",
-                "surface-tint": "#5f5e5b",
-                "on-surface": "#1b1c1c",
-                "tertiary-fixed-dim": "#e1c296",
-                "on-primary-fixed-variant": "#474743",
+                "secondary-container": "#bfe3e7",
+                "tertiary-container": "#f9f4ec",
+                "surface-tint": "#2a8e9e",
+                "on-surface": "#121e24",
+                "tertiary-fixed-dim": "#d5be9b",
+                "on-primary-fixed-variant": "#2c3f47",
                 "error": "#ba1a1a",
-                "secondary-fixed-dim": "#ffb4ac",
+                "secondary-fixed-dim": "#bfe3e7",
                 "on-error-container": "#93000a",
                 "surface-container-lowest": "#ffffff",
-                "inverse-on-surface": "#f3f0f0",
-                "primary": "#5f5e5b",
-                "surface": "#fcf9f8",
-                "outline-variant": "#c8c7be",
-                "on-tertiary-container": "#876d48",
-                "tertiary-fixed": "#ffddb0",
-                "on-secondary-container": "#7a433e",
-                "outline": "#787770",
-                "primary-fixed": "#e5e2dd",
-                "on-background": "#1b1c1c",
-                "tertiary": "#725a37",
+                "inverse-on-surface": "#edf3f5",
+                "primary": "#1e3b47",
+                "surface": "#f6f9fa",
+                "outline-variant": "#ccd7db",
+                "on-tertiary-container": "#907955",
+                "tertiary-fixed": "#ebd6b7",
+                "on-secondary-container": "#0e3e46",
+                "outline": "#6f838c",
+                "primary-fixed": "#d6e3e5",
+                "on-background": "#121e24",
+                "tertiary": "#bfa175",
                 "on-secondary": "#ffffff",
-                "background": "#fcf9f8",
-                "surface-variant": "#e4e2e1",
-                "surface-container-high": "#eae7e7",
-                "on-primary-container": "#72716d",
+                "background": "#f6f9fa",
+                "surface-variant": "#e0eaec",
+                "surface-container-high": "#e3ecef",
+                "on-primary-container": "#3d545e",
                 "on-primary": "#ffffff",
-                "secondary": "#884f49",
+                "secondary": "#2a8e9e",
                 "on-error": "#ffffff",
-                "on-primary-fixed": "#1c1c19",
-                "surface-container-highest": "#e4e2e1",
-                "inverse-surface": "#303030",
-                "surface-bright": "#fcf9f8",
-                "on-secondary-fixed": "#360e0b",
-                "secondary-fixed": "#ffdad6",
-                "on-surface-variant": "#474741",
-                "on-tertiary-fixed": "#281800",
-                "surface-container-low": "#f6f3f2",
-                "surface-dim": "#dcd9d9",
-                "primary-fixed-dim": "#c8c6c2"
+                "on-primary-fixed": "#091114",
+                "surface-container-highest": "#dce7e9",
+                "inverse-surface": "#222f35",
+                "surface-bright": "#f6f9fa",
+                "on-secondary-fixed": "#052024",
+                "secondary-fixed": "#d5f2f5",
+                "on-surface-variant": "#3d5059",
+                "on-tertiary-fixed": "#332308",
+                "surface-container-low": "#f0f5f7",
+                "surface-dim": "#d5e0e3",
+                "primary-fixed-dim": "#b0c8cb"
             },
             "borderRadius": {
                 "DEFAULT": "0.125rem",
@@ -141,9 +140,9 @@
 </head>
 <body class="bg-background text-on-surface selection:bg-secondary-container">
 <!-- Top Navigation Bar -->
-<header class="fixed top-0 w-full z-50 bg-surface/40 backdrop-blur-[20px] border-b-[0.5px] border-outline-variant/50 shadow-[0_40px_60px_-15px_rgba(136,79,73,0.05)]">
+<header class="fixed top-0 w-full z-50 bg-surface/40 backdrop-blur-[20px] border-b-[0.5px] border-outline-variant/50 shadow-[0_40px_60px_-15px_rgba(42,142,158,0.05)]">
 <div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
-<a class="font-headline-sm text-headline-sm text-on-surface tracking-tighter" href="index.html">SBR SKIN CLINIC</a>
+<a class="font-headline-sm text-headline-sm text-on-surface tracking-tighter" href="index.html">SAMPLE DENTAL CLINIC</a>
 <nav class="hidden md:flex items-center gap-8">
 <a class="text-on-surface-variant hover:text-secondary transition-colors duration-300 font-body-md text-body-md" href="index.html">Home</a>
 <a class="text-on-surface-variant hover:text-secondary transition-colors duration-300 font-body-md text-body-md" href="treatments.html">Treatments</a>
@@ -160,12 +159,12 @@
 <!-- Hero Section -->
 <section class="relative h-[819px] w-full flex items-center justify-center overflow-hidden">
 <div class="absolute inset-0 z-0">
-<img class="w-full h-full object-cover grayscale-[20%]" data-alt="A luxurious skin clinic interior with high ceilings and arched hallways. The lighting is soft and golden, reflecting off polished marble floors. Minimalist furniture in cream and rose tones creates a serene, medical-aesthetic atmosphere. Pristine, high-end environment with subtle warm lighting highlights and a clinical yet inviting mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuACKCuzd9X47ZJT6KkYuy0L5IJJju_klQdna6_xzeyqesa_5wLK0lyi9x4uWOHMeXTLJayhNy4bFgmmoklMgRLKlcYjCNo_2gJubc1Neacu-SPka9nOUSqLsA7njEJ_WymijpaycQ4fWXACe5xgjNo6SAzN01R4mxywZAgPW67DrZnrmNSWnxzxqh8QrCmGRlAAObwfqsyPVxs9TAn8ngZAy1ctCvBy1pWt0YK8tIA60rhmh2LhTxHZ3zoYPBpnxntq9WrJkrcK1Xo"/>
+<img class="w-full h-full object-cover grayscale-[20%]" data-alt="A modern dental clinic interior with clean white dental chair, polished floors and natural morning sunlight." src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1200&q=80"/>
 <div class="absolute inset-0 bg-primary/20 backdrop-brightness-75"></div>
 </div>
 <div class="relative z-10 text-center px-margin-mobile max-w-3xl">
 <span class="font-accent-label text-accent-label text-surface-container-lowest mb-4 block tracking-widest uppercase">Since 2012</span>
-<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-8">Where Science <br/><i class="italic">Meets Beauty</i></h1>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white mb-8">Where Science <br/><i class="italic">Meets Comfort</i></h1>
 <div class="w-px h-24 bg-white/40 mx-auto"></div>
 </div>
 </section>
@@ -179,15 +178,15 @@
 <div class="md:col-span-8">
 <div class="prose max-w-none">
 <p class="font-headline-sm text-headline-sm leading-relaxed mb-12 text-on-surface-variant">
-                            Founded on the principle that dermatology should be as restorative as it is precise, SBR Skin Clinic has spent over a decade redefining the boundaries of aesthetic medicine.
+                            Founded on the principle that dental care should be as comfortable as it is precise, Sample Dental Clinic has spent over a decade redefining the boundaries of modern dentistry.
                         </p>
 <blockquote class="border-l-[0.5px] border-tertiary pl-8 my-16">
-<p class="font-headline-md text-headline-md italic text-primary">"True skin health is not a surface-level achievement; it is a manifestation of scientific rigor and soul-deep serenity."</p>
-<footer class="mt-4 font-accent-label text-accent-label text-tertiary">— Dr. Sarah Bel-Rose, Founder</footer>
+<p class="font-headline-md text-headline-md italic text-primary">"True oral health is not just about a beautiful smile; it is a manifestation of scientific rigor, systemic wellness, and patient comfort."</p>
+<footer class="mt-4 font-accent-label text-accent-label text-tertiary">— Dr. Sarah Roberts, Founder</footer>
 </blockquote>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-12 font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
-<p>Our journey began in a small boutique space with a singular focus: evidence-based results delivered with uncompromising luxury. We believe that clinical environments shouldn't feel sterile. Instead, we've crafted a sanctuary where the highest medical standards coexist with a sensory experience that calms the mind as we treat the skin.</p>
-<p>Today, we stand at the forefront of the aesthetic industry, integrating cutting-edge laser technologies with bespoke regenerative protocols. Every treatment is a scientific narrative, written specifically for the unique topography of your skin.</p>
+<p>Our journey began with a singular focus: evidence-based results delivered with uncompromising patient comfort. We believe that clinical environments shouldn't feel scary or cold. Instead, we've crafted a sanctuary where the highest sterilization and medical standards coexist with a sensory experience that calms the mind as we restore your smile.</p>
+<p>Today, we stand at the forefront of the dental industry in Bangkok, integrating cutting-edge 3D intraoral scanners with painless laser procedures and custom aesthetic restorations. Every dental plan is a unique narrative, written specifically for your longevity and confidence.</p>
 </div>
 </div>
 </div>
@@ -198,14 +197,14 @@
 <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
 <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
 <div class="glass-card glow-shadow p-12 border-[0.5px] border-outline-variant/30 scroll-reveal">
-<span class="material-symbols-outlined text-secondary text-4xl mb-6" data-icon="biotech">biotech</span>
+<span class="material-symbols-outlined text-secondary text-4xl mb-6">biotech</span>
 <h3 class="font-headline-md text-headline-md mb-6">Our Mission</h3>
-<p class="font-body-lg text-body-lg text-on-surface-variant">To empower our clients through scientific skin health, utilizing the world's most advanced aesthetic technologies to deliver natural, life-enhancing results within a serene environment.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant">To empower our patients through scientific oral health, utilizing the world's most advanced dental technologies to deliver natural, life-enhancing smiles within a comfortable environment.</p>
 </div>
 <div class="glass-card glow-shadow p-12 border-[0.5px] border-outline-variant/30 scroll-reveal">
-<span class="material-symbols-outlined text-secondary text-4xl mb-6" data-icon="auto_awesome">auto_awesome</span>
+<span class="material-symbols-outlined text-secondary text-4xl mb-6">auto_awesome</span>
 <h3 class="font-headline-md text-headline-md mb-6">Our Vision</h3>
-<p class="font-body-lg text-body-lg text-on-surface-variant">To be the global benchmark for holistic aesthetic medicine, where the pursuit of beauty is seamlessly integrated with the rigorous practice of clinical wellness.</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant">To be the regional benchmark for holistic modern dentistry, where the pursuit of a beautiful smile is seamlessly integrated with the rigorous practice of clinical oral wellness.</p>
 </div>
 </div>
 </div>
@@ -225,7 +224,7 @@
 </div>
 <div class="timeline-dot absolute left-1/2 -translate-x-1/2 z-10"></div>
 <div class="bg-surface p-6 rounded-lg border-[0.5px] border-outline-variant/30">
-<p class="font-body-md text-body-md text-on-surface-variant">Dr. Sarah Bel-Rose opens the first SBR Skin Clinic in London, introducing the "Scientific Serenity" philosophy.</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Dr. Sarah Roberts opens the first Sample Dental Clinic, introducing the "Gentle Restoration" philosophy.</p>
 </div>
 </div>
 <!-- 2016 -->
@@ -236,7 +235,7 @@
 </div>
 <div class="timeline-dot absolute left-1/2 -translate-x-1/2 z-10"></div>
 <div class="md:text-right bg-surface p-6 rounded-lg border-[0.5px] border-outline-variant/30">
-<p class="font-body-md text-body-md text-on-surface-variant">First clinic in the region to integrate Pico-Laser technology and advanced regenerative peptides.</p>
+<p class="font-body-md text-body-md text-on-surface-variant">First clinic in the area to integrate advanced painless laser dentistry and digital 3D scans.</p>
 </div>
 </div>
 <!-- 2024 -->
@@ -247,7 +246,7 @@
 </div>
 <div class="timeline-dot absolute left-1/2 -translate-x-1/2 z-10"></div>
 <div class="bg-surface p-6 rounded-lg border-[0.5px] border-outline-variant/30">
-<p class="font-body-md text-body-md text-on-surface-variant">Opening of our state-of-the-art facility featuring the world's first AI-driven skin diagnostic suite.</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Opening of our state-of-the-art facility in Bangkok, featuring AI-driven digital diagnostics and modern oral surgeries.</p>
 </div>
 </div>
 </div>
@@ -256,7 +255,7 @@
 <section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto scroll-reveal">
 <div class="flex flex-col md:flex-row justify-between items-end mb-24">
 <div>
-<h2 class="font-headline-md text-headline-md">The Minds Behind Your Glow</h2>
+<h2 class="font-headline-md text-headline-md">The Minds Behind Your Smile</h2>
 <p class="font-body-lg text-body-lg text-on-surface-variant mt-4">Board-certified specialists dedicated to your transformation.</p>
 </div>
 <div class="hidden md:block w-32 h-[0.5px] bg-outline-variant mb-4"></div>
@@ -265,34 +264,34 @@
 <!-- Member 1 -->
 <div class="group text-center">
 <div class="relative w-full aspect-square rounded-full overflow-hidden mb-8 border border-outline-variant/30 p-2">
-<img class="w-full h-full object-cover rounded-full grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A professional portrait of a female dermatologist in a white clinical coat. She has a warm, confident smile and is set against a soft, cream-colored studio background. The aesthetic is clean, medical, and high-end, mirroring a luxury skincare brand profile. High key lighting with soft shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWySvzXW6uEUjBcBeaRuA5MmAGxJfOvWBdOQgmQGA-9snneUwfIttB3uL6HjXQkvWGLJAp7-WWKOtFnrUIb_FlOR4z-QHvGz7Kd28pseAAhctfdsX2heJ0M1LmTxeSwgNcpvZuV2FJSGh-sUGr9_q6C6iJk2i3cK_0MwLwy3E8Zc1t0FZogd6sIXh3F2j8uTjSSotHd1tNVa53jN2HObS2LELH2nTKp-f4oBetCxpkSQqqExr3MgHfAtw2y72XPHRjSOSf8jql5_E"/>
+<img class="w-full h-full object-cover rounded-full grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A portrait of a confident female dentist doctor in white coat." src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=80"/>
 </div>
-<h5 class="font-headline-sm text-headline-sm">Dr. Sarah Bel-Rose</h5>
-<p class="font-accent-label text-accent-label text-secondary mt-1">FOUNDER &amp; LEAD CLINICIAN</p>
+<h5 class="font-headline-sm text-headline-sm">Dr. Sarah Roberts</h5>
+<p class="font-accent-label text-accent-label text-secondary mt-1">FOUNDER &amp; LEAD DENTIST</p>
 </div>
 <!-- Member 2 -->
 <div class="group text-center">
 <div class="relative w-full aspect-square rounded-full overflow-hidden mb-8 border border-outline-variant/30 p-2">
-<img class="w-full h-full object-cover rounded-full grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="Portrait of a senior male dermatologist with distinguished features and spectacles. He is wearing a minimalist navy scrub top, appearing professional and experienced. The lighting is sophisticated, with a subtle glow around the silhouette. High-end editorial photography style in a clinical setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmH30tTQ3GSAIR341z5Leno88cm_ut0Rrd4s_9pPaV7hRNDzm46zP6dGfRj2eiP6aRjOHJnjjKvlYsYc_FWDENnitkVdK1boFWlhAiqBDazbbViZjWpmFd_WNa4fVJI600MvoO7d52tP-h0U_Lu13iCQNybakntqOZIjCc-pwpzMVkQidRmA_J2gO1R7hq9hv30kjR5nU9su6FgbL2LutBt1nthAQamGLYpuykcZzHkNbWxoa8EEbmcoEg_tMvBym0F_aGhSzyM8I"/>
+<img class="w-full h-full object-cover rounded-full grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A professional male orthodontist dentist in blue clinic scrubs." src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=800&q=80"/>
 </div>
 <h5 class="font-headline-sm text-headline-sm">Dr. Julian Vance</h5>
-<p class="font-accent-label text-accent-label text-secondary mt-1">HEAD OF DERMATOLOGY</p>
+<p class="font-accent-label text-accent-label text-secondary mt-1">HEAD OF ORTHODONTICS</p>
 </div>
 <!-- Member 3 -->
 <div class="group text-center">
 <div class="relative w-full aspect-square rounded-full overflow-hidden mb-8 border border-outline-variant/30 p-2">
-<img class="w-full h-full object-cover rounded-full grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="Professional portrait of a female aesthetic nurse specialist with glowing skin and a friendly demeanor. She wears a clean, white modern medical tunic. The background is a blurred high-end clinic hallway with soft ambient lighting. Soft, premium, and welcoming visual style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-hf2iiPR_QEeVcexjqS1HhxPAxdv0JImIsHj-gbkA42e0pEa0vq9zvIipoBh694G2a47a5igLbysq4W73pkR9gI1He9JnuErHcb5alUrife47Wcxxv4_rxEsIg_TpEdbn31xeQ5bwQabL2DgldlLROd_nSDDUKWNZ99UsgMz6f1usnGI7yvZeN4oy4IOPFqovJkRnNjXuWFICFTZwKDKj_TYGAlvIiCRf_JF1fNjXMCx-YY_wgyOggFxYka5oYubJZA73A65_P7s"/>
+<img class="w-full h-full object-cover rounded-full grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A professional female dental hygienist specialist smiling." src="https://images.unsplash.com/photo-1594824497964-58615b41637b?auto=format&fit=crop&w=800&q=80"/>
 </div>
 <h5 class="font-headline-sm text-headline-sm">Elena Rossi</h5>
-<p class="font-accent-label text-accent-label text-secondary mt-1">AESTHETIC SPECIALIST</p>
+<p class="font-accent-label text-accent-label text-secondary mt-1">DENTAL HYGIENIST</p>
 </div>
 <!-- Member 4 -->
 <div class="group text-center">
 <div class="relative w-full aspect-square rounded-full overflow-hidden mb-8 border border-outline-variant/30 p-2">
-<img class="w-full h-full object-cover rounded-full grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="Portrait of a young male clinical technician with a focused, professional expression. He is wearing a dark grey medical uniform. The setting is a bright, modern laboratory space with high-tech equipment visible in the soft-focus background. Clean, precise, and sophisticated medical aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9mw_MhuAuRou119XOzxL1LRjd3AV3EEf1_u04FjnTaNoPVa024j0dzTMKOiUvTdZqLcTlno3UrYB9Uvgqur_CPMUrr9qHyIAE_Vxkp8C_-WyR56x0PieFA-V0sHOcPvh8tMCH4nFc-oj3_wv-yDdK-ClWnWAySvyb9vheripC1a2ja9wCRN5SPZAHHGtFXWvx9tT09ewaJscovyml45vEHE1u3MGbs2QT84FpHq7jynymvXGQaGyZ9u51QA4dDrMXVNPd2kGkk0w"/>
+<img class="w-full h-full object-cover rounded-full grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="A young male clinical technician and dental assistant in gray scrubs." src="https://images.unsplash.com/photo-1622902046580-2b47f47f0471?auto=format&fit=crop&w=800&q=80"/>
 </div>
 <h5 class="font-headline-sm text-headline-sm">Marcus Chen</h5>
-<p class="font-accent-label text-accent-label text-secondary mt-1">LASER TECHNICIAN</p>
+<p class="font-accent-label text-accent-label text-secondary mt-1">DENTAL ASSISTANT</p>
 </div>
 </div>
 </section>
@@ -301,15 +300,15 @@
 <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-center">
 <p class="font-accent-label text-accent-label text-on-surface-variant mb-12 tracking-[0.2em] uppercase">Trusted &amp; Accredited</p>
 <div class="flex flex-wrap justify-center items-center gap-16 opacity-40 hover:opacity-80 transition-opacity duration-700">
-<div class="h-12 w-32 flex items-center justify-center font-headline-sm text-headline-sm border border-outline-variant p-2">FDA APPR</div>
-<div class="h-12 w-32 flex items-center justify-center font-headline-sm text-headline-sm border border-outline-variant p-2">BAAPS</div>
-<div class="h-12 w-32 flex items-center justify-center font-headline-sm text-headline-sm border border-outline-variant p-2">CQC REG</div>
-<div class="h-12 w-32 flex items-center justify-center font-headline-sm text-headline-sm border border-outline-variant p-2">ISA ASSOC</div>
-<div class="h-12 w-32 flex items-center justify-center font-headline-sm text-headline-sm border border-outline-variant p-2">GLOW AWARD</div>
+<div class="h-12 w-32 flex items-center justify-center font-headline-sm text-headline-sm border border-outline-variant p-2">TDA ASSOC</div>
+<div class="h-12 w-32 flex items-center justify-center font-headline-sm text-headline-sm border border-outline-variant p-2">ISO 9001</div>
+<div class="h-12 w-32 flex items-center justify-center font-headline-sm text-headline-sm border border-outline-variant p-2">JCI APPR</div>
+<div class="h-12 w-32 flex items-center justify-center font-headline-sm text-headline-sm border border-outline-variant p-2">ADA ASSOC</div>
+<div class="h-12 w-32 flex items-center justify-center font-headline-sm text-headline-sm border border-outline-variant p-2">SMILE AWARD</div>
 </div>
 </div>
 </section>
-<!-- Clinic Tour: Masonry Gallery -->
+<!-- Clinic Tour: Gallery -->
 <section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto scroll-reveal">
 <div class="text-center mb-24">
 <h2 class="font-headline-md text-headline-md">Inside Our Sanctuary</h2>
@@ -317,22 +316,22 @@
 </div>
 <div class="columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6">
 <div class="relative overflow-hidden ken-burns rounded-sm">
-<img class="w-full h-auto transition-transform duration-1000" data-alt="Close up of a luxury treatment room with a minimalist white bed and warm wooden accents. Soft light falls across a bowl of fresh lavender and professional glass skin care bottles. The atmosphere is quiet, serene, and ultra-high-end medical spa aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHE5TJ9J-NrVJE_jS7PmVswzeU6QcnKAkKBUvdK7oOSoa0xp5MpGWiEW43iyiLZMPrtVdqKjD4vD2QiISdVJCj8q3WOKypZwnMhgyv0VvpjPYMJmlsTAzBlIdQvtN9DiirDwho6Coy2xojC3vOoPLDZ-28_YpORqQBH7ze9ZpJWuu-DmfD2p8HTSdQRs_bIRQylZU0bLpwvSdlm90RV79VrmGWzppi8co21A8R-n8eOvATZwH7yHkBrEgQM34Rcs57mH09_qhCOXU"/>
+<img class="w-full h-auto transition-transform duration-1000" data-alt="A modern dental chair in a clean high-end clinic room." src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=800&q=80"/>
 </div>
 <div class="relative overflow-hidden ken-burns rounded-sm">
-<img class="w-full h-auto transition-transform duration-1000" data-alt="A minimalist reception desk made of curved ivory stone, backlit with soft rose gold lighting. The SBR SKIN CLINIC logo is subtly embossed on the wall behind. Wide, expansive space with high-end architectural design and a peaceful, welcoming mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDx7dEiySB_VGEga6D0vSD7fThN_E7OUqq54_Xf6RKHQ0Qt-I0Z9FVBHBL1TuCds-_ZvzoYy-_yak7vcKlndomOAeznCMon8mNfap84JAX3_jrhhRjCzaH1ekRivR_4lau60-i4BbZzIEARVuy59HjC__tNnt3Jg5DzolzbPSP8t0mR1bFisAXI9ZV5-q0sk14Fql3bOfm-J7h7AACy95ES7v2ygUIPIi-8pJ7x1ROvCuqGqhuCnJq15piCM0hWVsv0G4bnLWydycM"/>
+<img class="w-full h-auto transition-transform duration-1000" data-alt="A luxury reception desk in a minimalist clinical lobby." src="https://images.unsplash.com/photo-1512223792601-592a9809eed4?auto=format&fit=crop&w=800&q=80"/>
 </div>
 <div class="relative overflow-hidden ken-burns rounded-sm">
-<img class="w-full h-auto transition-transform duration-1000" data-alt="A bright, clinical consultation room featuring high-tech skin analysis machines and minimalist glass desks. Large floor-to-ceiling windows show a soft-focus garden view outside. The lighting is pristine and clinical yet balanced by warm morning sunlight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi7My345r9xiOQXXN6biHV-MooOGXTGmGdWYnXcCYlrLfZhKqUY5sfvA4ac-rg5N1E_EI7jXgELF1NDXf4OymImEhDjg89NjLw94PqiOLSfvmMaKdvBUJ8LZVpVyy4Yq9oAGTwXc4dRbqpxb2ZOnv6w0CT6n10Sk3ssaYX_5eXLQUYhbgqHzreS72NlxkeitX8uHoVeErUSciHDwsNsBwqgLy7ARCTpsqklZ-jfvz1jT8DMuJ466ZVvs7nhQLwvgZd2OpUTsnR6Qg"/>
+<img class="w-full h-auto transition-transform duration-1000" data-alt="A high-tech digital 3D intraoral scanner in a dental clinical room." src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=800&q=80"/>
 </div>
 <div class="relative overflow-hidden ken-burns rounded-sm">
-<img class="w-full h-auto transition-transform duration-1000" data-alt="Close up of high-end skincare serums in frosted glass bottles arranged on a white marble surface. Soft light-leaks create a glowing, dreamy skin-deep quality. The colors are muted ivories, pale golds, and soft roses. Pure editorial luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9cg9MTwTMXUYyoOQB1krxcYajRNYqcpl3I2QntY6Ad9TqBr2dz_11gg4k5wVZLd3YLCdaFLy0IVrGfj-eH5Li67j3pPeR9Ny6Okm0ufdj68mvJltIqypVS82QK8jvT_8y42GL960lQODf7aGfn3JFVXejZV0m8oDRdt1pnYxBwvdih6J9BOIMKW8mP24DpM-EhBIurO-h0ZUF7xgt9Js2mbm0f2GvxbLBNDVPGGAABiGS9KwQkUqupJ7yaPuY_HDEGYjK5BH-tXg"/>
+<img class="w-full h-auto transition-transform duration-1000" data-alt="Sterile high-end surgical instruments inside the dental clinic." src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80"/>
 </div>
 <div class="relative overflow-hidden ken-burns rounded-sm">
-<img class="w-full h-auto transition-transform duration-1000" data-alt="A serene waiting area with low-profile cream sofas and a minimalist coffee table holding editorial fashion magazines. Organic botanical line-art on the walls and a single large leaf plant provide a touch of nature. The space feels open, airy, and restorative." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8__SU5hMNhsR3oLiP-L_sq5mBLCTUWSum03otKnyVX0JO3eSJy6lSw6KFdyuTDJjayMGf96pPgGpQPFNJ6MrTttedW72Qw6Ped11aMZxr8vIfO0pZzeODylp5v-BLItw3QOQqwxQEjU72KnQALP19lD4uvn-L35diQqYe1bL4aMNvAamiYFK0YGl7cHnLXnknNwBQ7AIhwcv0GIs9L7jkYT26QTW4ujiF1akVdkDaWXY3GI7b6-0p15kWlu1bqa713HvRWhKqs7g"/>
+<img class="w-full h-auto transition-transform duration-1000" data-alt="A serene clinic waiting area with low sofas." src="https://images.unsplash.com/photo-1512223792601-592a9809eed4?auto=format&fit=crop&w=800&q=80"/>
 </div>
 <div class="relative overflow-hidden ken-burns rounded-sm">
-<img class="w-full h-auto transition-transform duration-1000" data-alt="A corridor in the clinic with rhythmic arched doorways and soft floor-recessed lighting. The palette is entirely monochrome creams and whites, creating a sense of infinite, clean space. The visual style is pure editorial minimalism and clinical precision." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBp_wjnh80BHJx8XLIhhDVpT29u17hKZ88M77XmPYcrLPKBiu9KYin4yxeh9w2yZvqOaFLxLtshGUEZS3ITQGAwMYKe7XMKAkdKRvkSgwR8Vn-PhCoRLvLL-GuNrBnNatI_2sK-8p-C0Rhwn7rN-6rCxWZQk6_qxOjTjI_0dKNYpAvDNVqfP1HgQ7FmJSk-HfA18sV4yuRi07nOogoDT88P8cpozY33h_cI8rUYs4RyonWGmnq2BDsD9Iz8-H3H79usPDR1mcyFRtA"/>
+<img class="w-full h-auto transition-transform duration-1000" data-alt="A clean modern clinical hallway with soft lighting." src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=800&q=80"/>
 </div>
 </div>
 </section>
@@ -341,8 +340,8 @@
 <footer class="bg-surface-container-low dark:bg-surface-container-highest border-t-[0.5px] border-outline-variant/30">
 <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto">
 <div class="col-span-1">
-<h6 class="font-headline-sm text-headline-sm text-primary uppercase mb-6">SBR SKIN CLINIC</h6>
-<p class="font-body-md text-body-md text-on-surface-variant">Where advanced dermatology meets the art of relaxation. Experience the future of skin health.</p>
+<h6 class="font-headline-sm text-headline-sm text-primary uppercase mb-6">SAMPLE DENTAL CLINIC</h6>
+<p class="font-body-md text-body-md text-on-surface-variant">Where advanced dentistry meets patient comfort. Experience the future of oral health.</p>
 </div>
 <div>
 <h6 class="font-accent-label text-accent-label uppercase mb-6">Quick Links</h6>
@@ -355,10 +354,10 @@
 </div>
 <div>
 <h6 class="font-accent-label text-accent-label uppercase mb-6">Visit Us</h6>
-<p class="font-body-md text-body-md text-on-surface-variant">124 Serenity Square,<br/>Harley District, London<br/>W1G 0AN</p>
+<p class="font-body-md text-body-md text-on-surface-variant">3627/135 Soi Trok Nok Khet,<br/>Bang Kho Laem, Bangkok<br/>10120</p>
 <div class="mt-4 flex gap-4">
-<a class="text-on-surface-variant hover:text-secondary" href="#"><span class="material-symbols-outlined" data-icon="language">language</span></a>
-<a class="text-on-surface-variant hover:text-secondary" href="#"><span class="material-symbols-outlined" data-icon="share">share</span></a>
+<a class="text-on-surface-variant hover:text-secondary" href="#"><span class="material-symbols-outlined">language</span></a>
+<a class="text-on-surface-variant hover:text-secondary" href="#"><span class="material-symbols-outlined">share</span></a>
 </div>
 </div>
 <div>
@@ -366,13 +365,13 @@
 <div class="relative">
 <input class="w-full bg-transparent border-0 border-b border-outline-variant/30 focus:border-tertiary focus:ring-0 px-0 py-2 font-body-md text-body-md" placeholder="Your email address" type="email"/>
 <button class="absolute right-0 bottom-2 text-tertiary hover:translate-x-1 transition-transform">
-<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+<span class="material-symbols-outlined">arrow_forward</span>
 </button>
 </div>
 </div>
 </div>
 <div class="border-t border-outline-variant/10 py-8 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
-<p class="font-body-md text-body-md text-on-surface-variant opacity-60">© 2024 SBR Skin Clinic. All rights reserved.</p>
+<p class="font-body-md text-body-md text-on-surface-variant opacity-60">© 2024 Sample Dental Clinic. All rights reserved.</p>
 <a class="font-body-md text-body-md text-on-surface-variant opacity-60 hover:opacity-100" href="#">Privacy Policy</a>
 </div>
 </footer>
@@ -405,4 +404,5 @@
             }
         });
     </script>
-</body></html>
+</body>
+</html>

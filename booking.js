@@ -1,4 +1,4 @@
-// booking.js - Reusable Booking Modal, Newsletter, and Contact Integrations for SBR Skin Clinic
+// booking.js - Reusable Booking Modal, Newsletter, and Contact Integrations for Sample Dental Clinic
 
 document.addEventListener('DOMContentLoaded', () => {
   injectModalStyles();
@@ -52,8 +52,8 @@ function injectBookingModal() {
 
         <!-- Header -->
         <div class="text-center mb-8">
-          <span class="font-accent-label text-accent-label text-secondary uppercase tracking-[0.2em] mb-2 block">Bespoke Care</span>
-          <h2 class="font-headline-md text-headline-md text-primary">Schedule Consultation</h2>
+          <span class="font-accent-label text-accent-label text-secondary uppercase tracking-[0.2em] mb-2 block">Gentle Care</span>
+          <h2 class="font-headline-md text-headline-md text-primary">Book an Appointment</h2>
           <div class="w-12 h-[1px] bg-tertiary-fixed-dim mx-auto mt-4"></div>
         </div>
 
@@ -77,21 +77,21 @@ function injectBookingModal() {
             <!-- Phone -->
             <div class="flex flex-col">
               <label for="b-phone" class="font-accent-label text-accent-label text-primary uppercase mb-2">Phone Number</label>
-              <input type="tel" id="b-phone" required placeholder="+44 7700 900077" class="bg-transparent border-0 border-b border-outline-variant/60 focus:border-secondary focus:ring-0 px-0 py-2.5 font-body-md text-on-surface placeholder:text-on-surface-variant/40 transition-colors duration-300">
+              <input type="tel" id="b-phone" required placeholder="063-962-4461" class="bg-transparent border-0 border-b border-outline-variant/60 focus:border-secondary focus:ring-0 px-0 py-2.5 font-body-md text-on-surface placeholder:text-on-surface-variant/40 transition-colors duration-300">
             </div>
 
             <!-- Treatment selection -->
             <div class="flex flex-col">
               <label for="b-treatment" class="font-accent-label text-accent-label text-primary uppercase mb-2">Treatment</label>
               <select id="b-treatment" required class="bg-transparent border-0 border-b border-outline-variant/60 focus:border-secondary focus:ring-0 px-0 py-2.5 font-body-md text-on-surface transition-colors duration-300">
-                <option value="" disabled selected class="text-on-surface-variant/40">Select a treatment</option>
-                <option value="Laser Skin Resurfacing">Laser Skin Resurfacing</option>
-                <option value="Botox & Fillers">Botox & Fillers</option>
-                <option value="HydraFacial Luxe">HydraFacial Luxe</option>
-                <option value="Microneedling RF">Microneedling RF</option>
-                <option value="Sculpt & Tone">Sculpt & Tone</option>
-                <option value="PRP Hair Therapy">PRP Hair Therapy</option>
-                <option value="General Skin Consultation">General Skin Consultation</option>
+                <option value="" disabled selected class="text-on-surface-variant/40">Select a service</option>
+                <option value="General Dental Exam & Cleaning">General Dental Exam & Cleaning</option>
+                <option value="Professional Teeth Whitening">Professional Teeth Whitening</option>
+                <option value="Invisalign Clear Aligners">Invisalign Clear Aligners</option>
+                <option value="Porcelain Veneers">Porcelain Veneers</option>
+                <option value="Dental Implants">Dental Implants</option>
+                <option value="Root Canal Therapy">Root Canal Therapy</option>
+                <option value="Emergency Dental Care">Emergency Dental Care</option>
               </select>
             </div>
           </div>
@@ -381,7 +381,7 @@ function setupContactFormListeners() {
         });
 
         if (response.ok) {
-          showToast('Message Sent', 'Thank you. Our medical team will get back to you shortly.');
+          showToast('Message Sent', 'Thank you. Our dental team will get back to you shortly.');
           form.reset();
         } else {
           showToast('Message Failed', 'Could not send message. Please try again.', 'error');
@@ -409,7 +409,7 @@ function showToast(title, message, type = 'success') {
   const borderClass = type === 'success' ? 'border-secondary/40' : 'border-error/40';
 
   const toastHtml = `
-    <div class="sbr-toast-container fixed top-24 right-4 md:right-8 z-[200] max-w-sm w-full bg-[#fcf9f8]/95 border-[0.5px] ${borderClass} glass-card p-4 rounded-xl shadow-xl animate-toast flex items-start gap-4">
+    <div class="sbr-toast-container fixed top-24 right-4 md:right-8 z-[200] max-w-sm w-full bg-[#f6f9fa]/95 border-[0.5px] ${borderClass} glass-card p-4 rounded-xl shadow-xl animate-toast flex items-start gap-4">
       <span class="material-symbols-outlined ${iconColor} text-2xl mt-0.5" style="font-variation-settings: 'FILL' 1;">${icon}</span>
       <div class="flex-1">
         <h4 class="font-headline-sm text-[16px] text-primary font-medium">${title}</h4>

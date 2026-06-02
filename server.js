@@ -101,7 +101,7 @@ async function sendMailHelper(to, subject, html) {
   await initMailer();
   
   const mailOptions = {
-    from: '"SBR Skin Clinic" <appointments@sbrskin.clinic>',
+    from: '"Sample Dental Clinic" <appointments@sampledental.clinic>',
     to,
     subject,
     html
@@ -170,18 +170,18 @@ async function getAvailableSlots(date) {
 // Send booking confirmation email
 async function sendConfirmationEmail(booking) {
   const html = `
-    <div style="font-family: 'DM Sans', Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 40px; background-color: #fcf9f8; color: #1b1c1c; border: 1px solid #c8c7be; border-radius: 8px;">
+    <div style="font-family: 'DM Sans', Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 40px; background-color: #f6f9fa; color: #121e24; border: 1px solid #ccd7db; border-radius: 8px;">
       <div style="text-align: center; margin-bottom: 30px;">
-        <h1 style="font-family: 'EB Garamond', Georgia, serif; font-size: 28px; color: #5f5e5b; margin: 0 0 10px 0; font-weight: normal; letter-spacing: -0.02em;">SBR SKIN CLINIC</h1>
-        <p style="font-size: 11px; color: #884f49; text-transform: uppercase; letter-spacing: 0.15em; margin: 0;">Appointment Confirmed</p>
-        <div style="width: 40px; height: 1px; background-color: #725a37; margin: 20px auto 0;"></div>
+        <h1 style="font-family: 'EB Garamond', Georgia, serif; font-size: 28px; color: #1e3b47; margin: 0 0 10px 0; font-weight: normal; letter-spacing: -0.02em;">SAMPLE DENTAL CLINIC</h1>
+        <p style="font-size: 11px; color: #2a8e9e; text-transform: uppercase; letter-spacing: 0.15em; margin: 0;">Appointment Confirmed</p>
+        <div style="width: 40px; height: 1px; background-color: #bfa175; margin: 20px auto 0;"></div>
       </div>
       
-      <p style="font-size: 16px; line-height: 1.6; color: #474741; margin-bottom: 20px;">Dear ${booking.name},</p>
+      <p style="font-size: 16px; line-height: 1.6; color: #3d5059; margin-bottom: 20px;">Dear ${booking.name},</p>
       
-      <p style="font-size: 15px; line-height: 1.6; color: #474741; margin-bottom: 30px;">We are pleased to confirm your appointment at SBR Skin Clinic. Our medical team is looking forward to welcoming you.</p>
+      <p style="font-size: 15px; line-height: 1.6; color: #3d5059; margin-bottom: 30px;">We are pleased to confirm your appointment at Sample Dental Clinic. Our dental team is looking forward to welcoming you.</p>
       
-      <div style="background-color: #faf7f2; border-left: 3px solid #884f49; padding: 20px; margin-bottom: 30px; border-radius: 4px;">
+      <div style="background-color: #e6f0f2; border-left: 3px solid #2a8e9e; padding: 20px; margin-bottom: 30px; border-radius: 4px;">
         <h4 style="margin: 0 0 12px 0; font-size: 14px; text-transform: uppercase; letter-spacing: 0.1em; color: #5f5e5b;">Your Session Details</h4>
         <table style="width: 100%; border-collapse: collapse; font-size: 14px; color: #474741;">
           <tr>
@@ -203,14 +203,14 @@ async function sendConfirmationEmail(booking) {
         If you need to cancel or reschedule, please contact us at least 24 hours prior to your slot.
       </p>
 
-      <div style="text-align: center; font-size: 12px; color: #787770; border-top: 1px solid #c8c7be; padding-top: 25px;">
-        <p style="margin: 0 0 5px 0;">SBR Skin Clinic • Harley District, London</p>
-        <p style="margin: 0;">Scientific precision, editorial serenity.</p>
+      <div style="text-align: center; font-size: 12px; color: #6f838c; border-top: 1px solid #ccd7db; padding-top: 25px;">
+        <p style="margin: 0 0 5px 0;">Sample Dental Clinic • Bang Kho Laem, Bangkok</p>
+        <p style="margin: 0;">Scientific precision, patient comfort.</p>
       </div>
     </div>
   `;
   
-  await sendMailHelper(booking.email, `Appointment Confirmed - SBR Skin Clinic`, html);
+  await sendMailHelper(booking.email, `Appointment Confirmed - Sample Dental Clinic`, html);
 }
 
 // Send rescheduling email with available time slots
@@ -240,20 +240,20 @@ async function sendCancellationEmail(booking) {
   }
 
   const html = `
-    <div style="font-family: 'DM Sans', Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 40px; background-color: #fcf9f8; color: #1b1c1c; border: 1px solid #c8c7be; border-radius: 8px;">
+    <div style="font-family: 'DM Sans', Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 40px; background-color: #f6f9fa; color: #121e24; border: 1px solid #ccd7db; border-radius: 8px;">
       <div style="text-align: center; margin-bottom: 30px;">
-        <h1 style="font-family: 'EB Garamond', Georgia, serif; font-size: 28px; color: #5f5e5b; margin: 0 0 10px 0; font-weight: normal; letter-spacing: -0.02em;">SBR SKIN CLINIC</h1>
-        <p style="font-size: 11px; color: #884f49; text-transform: uppercase; letter-spacing: 0.15em; margin: 0;">Booking Update Needed</p>
-        <div style="width: 40px; height: 1px; background-color: #725a37; margin: 20px auto 0;"></div>
+        <h1 style="font-family: 'EB Garamond', Georgia, serif; font-size: 28px; color: #1e3b47; margin: 0 0 10px 0; font-weight: normal; letter-spacing: -0.02em;">SAMPLE DENTAL CLINIC</h1>
+        <p style="font-size: 11px; color: #2a8e9e; text-transform: uppercase; letter-spacing: 0.15em; margin: 0;">Booking Update Needed</p>
+        <div style="width: 40px; height: 1px; background-color: #bfa175; margin: 20px auto 0;"></div>
       </div>
       
-      <p style="font-size: 16px; line-height: 1.6; color: #474741; margin-bottom: 20px;">Dear ${booking.name},</p>
+      <p style="font-size: 16px; line-height: 1.6; color: #3d5059; margin-bottom: 20px;">Dear ${booking.name},</p>
       
-      <p style="font-size: 15px; line-height: 1.6; color: #474741; margin-bottom: 20px;">
-        Thank you for choosing SBR Skin Clinic. We received your booking request for <strong>${booking.treatment}</strong>.
+      <p style="font-size: 15px; line-height: 1.6; color: #3d5059; margin-bottom: 20px;">
+        Thank you for choosing Sample Dental Clinic. We received your booking request for <strong>${booking.treatment}</strong>.
       </p>
       
-      <p style="font-size: 15px; line-height: 1.6; color: #884f49; margin-bottom: 25px; font-weight: 500;">
+      <p style="font-size: 15px; line-height: 1.6; color: #2a8e9e; margin-bottom: 25px; font-weight: 500;">
         We regret to inform you that your requested time slot of <strong>${booking.time}</strong> on <strong>${booking.date}</strong> is no longer available.
       </p>
 
@@ -263,9 +263,9 @@ async function sendCancellationEmail(booking) {
         Please reply directly to this email or make a new booking with one of the available times above. We apologize for the inconvenience and look forward to seeing you.
       </p>
 
-      <div style="text-align: center; font-size: 12px; color: #787770; border-top: 1px solid #c8c7be; padding-top: 25px;">
-        <p style="margin: 0 0 5px 0;">SBR Skin Clinic • Harley District, London</p>
-        <p style="margin: 0;">Scientific precision, editorial serenity.</p>
+      <div style="text-align: center; font-size: 12px; color: #6f838c; border-top: 1px solid #ccd7db; padding-top: 25px;">
+        <p style="margin: 0 0 5px 0;">Sample Dental Clinic • Bang Kho Laem, Bangkok</p>
+        <p style="margin: 0;">Scientific precision, patient comfort.</p>
       </div>
     </div>
   `;
